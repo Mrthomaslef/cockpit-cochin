@@ -102,10 +102,12 @@ def main():
     (OUT / "embedded_data.js").write_text(
         "window.COCKPIT_DATA = " + json.dumps(data, ensure_ascii=False) + ";\n", encoding="utf-8")
 
-    # Flux compact pour le compagnon ESP32 (14 jours, sans accents pour les polices embarquées)
+    # Flux compact pour le compagnon ESP32 (15 jours, Latin-1 pour les polices embarquées)
     def fold(s):
-        s = s.replace("—", "-").replace("–", "-").replace("’", "'").replace("·", "-")
-        return unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode()
+        # Les polices de l'écran (u8g2 *_tf) couvrent le Latin-1 : on garde les accents,
+        # on remplace seulement les symboles hors Latin-1.
+        s = s.replace("—", "-").replace("–", "-").replace("’", "'").replace("…", "...")
+        return "".join(c if ord(c) < 256 else "" for c in unicodedata.normalize("NFC", s))
     esp = {"gen": now[:16], "days": []}
     for i in range(0, 15):
         k = (today + timedelta(days=i)).isoformat()
