@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0b1220">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Cockpit">
+<title>Cockpit Cochin — Radio B</title>
+<link rel="icon" href="assets/icon.svg?v=1" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/icon-192.png?v=1">
+<link rel="manifest" href="manifest.json?v=1">
+<style>
+  :root{
+    --bg:#0b1220; --card:#121b2e; --card2:#17223a; --line:#22304d;
+    --ink:#e8eefb; --mute:#8fa1c3; --accent:#38bdf8; --gold:#fbbf24; --rose:#fb7185; --green:#34d399;
+    --r:16px;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;background:var(--bg);color:var(--ink);
+    font:15px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+  body{min-height:100vh;overflow-x:hidden}
+  button,a,.tap{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+  @media (hover:none) and (pointer:coarse){ html,body{overscroll-behavior-y:contain} }
+
+  .wrap{max-width:1180px;margin:0 auto;padding:16px 16px calc(28px + env(safe-area-inset-bottom))}
+  header{display:flex;align-items:center;gap:12px;margin-bottom:14px}
+  header img{width:40px;height:40px;border-radius:11px}
+  header h1{font-size:18px;margin:0;letter-spacing:.2px}
+  header .sub{color:var(--mute);font-size:12.5px}
+  .clock{margin-left:auto;text-align:right}
+  .clock b{font-size:24px;font-variant-numeric:tabular-nums;letter-spacing:.5px}
+  .clock div{color:var(--mute);font-size:12px}
+
+  .daynav{display:flex;align-items:center;gap:8px;margin:4px 0 14px}
+  .daynav button{background:var(--card);color:var(--ink);border:1px solid var(--line);
+    width:40px;height:40px;border-radius:12px;font-size:18px;cursor:pointer}
+  .daynav .label{flex:1;text-align:center;font-weight:650;font-size:16px}
+  .daynav .label small{display:block;color:var(--mute);font-weight:500;font-size:12px}
+  .today-pill{display:inline-block;margin-left:6px;padding:1px 8px;border-radius:99px;background:var(--accent);
+    color:#04121f;font-size:11px;font-weight:700;vertical-align:2px}
+
+  .grid{display:grid;gap:12px;grid-template-columns:repeat(12,1fr)}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:14px;min-width:0}
+  .card h2{margin:0 0 10px;font-size:12px;text-transform:uppercase;letter-spacing:1.1px;color:var(--mute);font-weight:700}
+  .c-me{grid-column:span 5} .c-garde{grid-column:span 3} .c-ev{grid-column:span 4}
+  .c-week{grid-column:span 12} .c-int{grid-column:span 7} .c-tools{grid-column:span 5}
+  @media (max-width:900px){ .c-me,.c-garde,.c-ev,.c-int,.c-tools{grid-column:span 12} }
+
+  .half{display:flex;gap:12px;align-items:flex-start;padding:9px 0;border-top:1px solid var(--line)}
+  .half:first-of-type{border-top:0;padding-top:0}
+  .half .t{width:84px;flex:none;color:var(--mute);font-size:12px;font-weight:700;padding-top:3px}
+  .chips{display:flex;flex-wrap:wrap;gap:6px}
+  .chip{background:var(--card2);border:1px solid var(--line);border-radius:10px;padding:5px 10px;font-weight:600;font-size:14px}
+  .chip.ri{border-color:#0e7490;background:#082f3f}
+  .chip.free{color:var(--green);border-color:#14532d;background:#052e1c}
+  .empty{color:var(--mute);font-style:italic}
+
+  .garde-row{display:flex;justify-content:space-between;gap:8px;padding:7px 0;border-top:1px solid var(--line)}
+  .garde-row:first-of-type{border-top:0}
+  .garde-row span{color:var(--mute);font-size:13px}
+  .garde-row b{text-align:right}
+  .me-garde{color:var(--gold)}
+
+  .ev{padding:8px 10px;border-radius:12px;background:var(--card2);margin-bottom:7px;font-size:14px}
+  .ev small{display:block;color:var(--mute);font-size:12px}
+  .ev.mandatory{border-left:3px solid var(--rose)}
+  .ev.cas_mardi{border-left:3px solid var(--accent)} .ev.biblio_vendredi{border-left:3px solid var(--green)}
+  .ev.cours_internes{border-left:3px solid var(--gold)}
+
+  .week{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:8px}
+  @media (max-width:700px){ .week{grid-template-columns:repeat(2,minmax(0,1fr))} }
+  .wd{background:var(--card2);border:1px solid var(--line);border-radius:12px;padding:9px;cursor:pointer;min-width:0}
+  .wd.sel{outline:2px solid var(--accent)} .wd.past{opacity:.55}
+  .wd .h{font-weight:700;font-size:13px;margin-bottom:5px;display:flex;justify-content:space-between}
+  .wd .h .g{color:var(--gold)}
+  .wd .l{font-size:12px;color:var(--mute);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .wd .l b{color:var(--ink);font-weight:600}
+
+  table{width:100%;border-collapse:collapse;font-size:13.5px;table-layout:fixed}
+  th{color:var(--mute);font-size:11.5px;text-align:left;font-weight:700;text-transform:uppercase;letter-spacing:.6px;padding:0 6px 6px}
+  td{padding:6px;border-top:1px solid var(--line);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+
+  .tools{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:8px}
+  .tool{display:flex;align-items:center;gap:9px;padding:10px;border-radius:12px;background:var(--card2);
+    border:1px solid var(--line);color:var(--ink);text-decoration:none;font-weight:600;font-size:13.5px;min-width:0}
+  .tool:hover{border-color:var(--accent)}
+  .tool .e{font-size:20px;flex:none}
+  .tool span:last-child{overflow:hidden;text-overflow:ellipsis}
+
+  footer{margin-top:16px;color:var(--mute);font-size:12px;text-align:center}
+  .stale{color:var(--rose)}
+
+  #ptr{position:fixed;left:50%;top:10px;transform:translateX(-50%);width:34px;height:34px;border-radius:50%;
+    background:var(--card);border:1px solid var(--line);display:grid;place-items:center;opacity:0;z-index:9;pointer-events:none}
+  #ptr svg{width:18px;height:18px;stroke:var(--accent)}
+  #ptr.spin svg{animation:sp .8s linear infinite} @keyframes sp{to{transform:rotate(360deg)}}
+</style>
+</head>
+<body>
+<div id="ptr"><svg viewBox="0 0 24 24" fill="none" stroke-width="2.4" stroke-linecap="round"><path d="M20 12a8 8 0 1 1-2.34-5.66"/><path d="M20 4v4h-4"/></svg></div>
+<div class="wrap">
+  <header>
+    <img src="assets/icon.svg?v=1" alt="">
+    <div><h1>Cockpit Cochin</h1><div class="sub" id="sem">Radiologie B</div></div>
+    <div class="clock"><b id="clk">--:--</b><div id="clkd"></div></div>
+  </header>
+
+  <div class="daynav">
+    <button id="prev" aria-label="Jour précédent">‹</button>
+    <div class="label tap" id="dlabel" title="Revenir à aujourd'hui"></div>
+    <button id="next" aria-label="Jour suivant">›</button>
+  </div>
+
+  <div class="grid">
+    <section class="card c-me"><h2>Mes vacations</h2><div id="me"></div></section>
+    <section class="card c-garde"><h2>Garde</h2><div id="garde"></div></section>
+    <section class="card c-ev"><h2>Au service</h2><div id="ev"></div></section>
+    <section class="card c-week"><h2>Semaine</h2><div class="week" id="week"></div></section>
+    <section class="card c-int"><h2>Internes</h2><div id="int"></div></section>
+    <section class="card c-tools"><h2>Outils</h2><div class="tools" id="tools"></div></section>
+  </div>
+  <footer id="foot"></footer>
+</div>
+
+<script src="data/embedded_data.js?v=1"></script>
+<script>
+const VERSION = 1;
+// Purge d'éventuels anciens Service Workers / caches : la page doit toujours être fraîche
+if ('serviceWorker' in navigator) navigator.serviceWorker.getRegistrations().then(rs => rs.forEach(r => r.unregister()));
+if (window.caches) caches.keys().then(ks => ks.forEach(k => caches.delete(k)));
+
+const TOOLS = [
+  ['📅','Agenda RI','https://mrthomaslef.github.io/agenda-cochin/'],
+  ['🩺','Espace Internes','https://mrthomaslef.github.io/agenda-internes/'],
+  ['🦴','COCHIN·OS','https://mrthomaslef.github.io/guide-interne-cochin-os/'],
+  ['🩸','Anticoagulants','https://mrthomaslef.github.io/guide-interne-cochin-os/anticoagulants/'],
+  ['💉','Infiltrations écho','https://mrthomaslef.github.io/infiltration-sous-echo/'],
+  ['📚','BiblioOstéo','https://mrthomaslef.github.io/biblioosteo/'],
+  ['📝','PréCR','https://mrthomaslef.github.io/precr/'],
+  ['✏️','Schémas de RI','https://mrthomaslef.github.io/schemas-ri/'],
+  ['🍅','TomatoCalc','https://mrthomaslef.github.io/Tomatocalc/'],
+  ['🖥️','TPack PACS','https://mrthomaslef.github.io/dicomviewer/'],
+  ['🧠','Quiz Cotten','https://quizcotten.fr'],
+  ['🏥','Télétravail AP-HP','https://mrthomaslef.github.io/allinone/teletravail/'],
+];
+
+let DATA = window.COCKPIT_DATA || {days:{}};
+const iso = d => d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+const parse = s => { const [y,m,d] = s.split('-').map(Number); return new Date(y, m-1, d); };
+const addDays = (s,n) => { const d = parse(s); d.setDate(d.getDate()+n); return iso(d); };
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fmtLong = s => parse(s).toLocaleDateString('fr-FR',{weekday:'long',day:'numeric',month:'long'});
+const fmtShort = s => parse(s).toLocaleDateString('fr-FR',{weekday:'short',day:'numeric'});
+
+let sel = iso(new Date());
+
+function chip(t){
+  const free = /libre|férié|off|congé|repos/i.test(t);
+  const ri = /geste|consult|ucsa|biops|ri\b/i.test(t);
+  return `<span class="chip ${free?'free':ri?'ri':''}">${esc(t)}</span>`;
+}
+
+function render(){
+  const today = iso(new Date());
+  const day = DATA.days[sel] || {me:{am:[],pm:[]},garde:{},events:[],internes:{am:[],pm:[]}};
+  const wk = parse(sel).getDay(), weekend = wk===0 || wk===6;
+
+  document.getElementById('dlabel').innerHTML =
+    esc(fmtLong(sel).replace(/^./,c=>c.toUpperCase())) + (sel===today?'<span class="today-pill">Aujourd’hui</span>':'') +
+    `<small>${esc(day.holiday || (weekend ? 'Week-end' : ''))}</small>`;
+
+  // Mes vacations
+  const unknown = DATA.planningUntil && sel > DATA.planningUntil;
+  document.getElementById('me').innerHTML = ['am','pm'].map(h => {
+    const items = (day.me||{})[h] || [];
+    const body = items.length ? `<div class="chips">${items.map(chip).join('')}</div>`
+      : `<span class="empty">${unknown ? 'Planning senior pas encore publié' : weekend ? '—' : 'Rien de prévu'}</span>`;
+    return `<div class="half"><div class="t">${h==='am'?'MATIN':'APRÈS-MIDI'}</div>${body}</div>`;
+  }).join('');
+
+  // Garde
+  const g = day.garde || {};
+  document.getElementById('garde').innerHTML = (g.senior || g.interne) ? `
+    <div class="garde-row"><span>Senior</span><b class="${g.seniorIsMe?'me-garde':''}">${g.seniorIsMe?'⭐ Toi':esc(g.senior||'—')}</b></div>
+    <div class="garde-row"><span>Interne</span><b>${esc(g.interne||'—')}</b></div>
+    ${g.nature?`<div class="garde-row"><span>Type</span><b>${esc(g.nature)}</b></div>`:''}` : '<span class="empty">Pas d’information</span>';
+
+  // Événements
+  const evs = day.events || [];
+  document.getElementById('ev').innerHTML = evs.length ? evs.map(e =>
+    `<div class="ev ${esc(e.kind)} ${e.mandatory?'mandatory':''}">${esc(e.text)}${e.where?`<small>${esc(e.where)}</small>`:''}</div>`
+  ).join('') : '<span class="empty">Aucun staff, cours ou réunion</span>';
+
+  // Semaine (lundi → dimanche de la semaine sélectionnée)
+  const monday = addDays(sel, -((wk+6)%7));
+  let wh = '';
+  for (let i=0;i<7;i++){
+    const k = addDays(monday,i), x = DATA.days[k] || {me:{am:[],pm:[]},garde:{}};
+    const am = (x.me.am||[]).join(' + '), pm = (x.me.pm||[]).join(' + ');
+    wh += `<div class="wd tap ${k===sel?'sel':''} ${k<today?'past':''}" data-d="${k}">
+      <div class="h"><span>${esc(fmtShort(k))}</span>${x.garde && x.garde.seniorIsMe?'<span class="g">⭐ garde</span>':''}</div>
+      <div class="l">M · <b>${esc(am||'—')}</b></div><div class="l">AM · <b>${esc(pm||'—')}</b></div></div>`;
+  }
+  const weekEl = document.getElementById('week'); weekEl.innerHTML = wh;
+  weekEl.querySelectorAll('.wd').forEach(el => el.onclick = () => { sel = el.dataset.d; render(); });
+
+  // Internes
+  const I = day.internes || {am:[],pm:[]};
+  const names = [...new Set([...(I.am||[]),...(I.pm||[])].map(x=>x.interne))];
+  const pick = (h,n) => ((I[h]||[]).filter(x=>x.interne===n).map(x=>x.poste).join(', ')) || '—';
+  document.getElementById('int').innerHTML = names.length ? `<table><thead><tr><th>Interne</th><th>Matin</th><th>Après-midi</th></tr></thead><tbody>${
+    names.map(n=>`<tr><td><b>${esc(n)}</b></td><td>${esc(pick('am',n))}</td><td>${esc(pick('pm',n))}</td></tr>`).join('')}</tbody></table>`
+    : '<span class="empty">Pas de planning internes ce jour</span>';
+
+  // Pied de page
+  const gen = DATA.generatedAt ? new Date(DATA.generatedAt) : null;
+  const ageH = gen ? (Date.now()-gen)/36e5 : 999;
+  document.getElementById('foot').innerHTML = `Données du ${gen?gen.toLocaleString('fr-FR',{dateStyle:'short',timeStyle:'short'}):'?'}`+
+    (ageH>36?' <span class="stale">· à rafraîchir</span>':'') + ` · planning senior jusqu’au ${DATA.planningUntil?esc(fmtShort(DATA.planningUntil)):'?'} · aucune donnée patient · v${VERSION}`;
+  document.getElementById('sem').textContent = 'Radiologie B' + (DATA.semester ? ' · ' + DATA.semester : '');
+}
+
+document.getElementById('tools').innerHTML = TOOLS.map(([e,n,u]) =>
+  `<a class="tool" href="${u}" target="_blank" rel="noopener"><span class="e">${e}</span><span>${esc(n)}</span></a>`).join('');
+document.getElementById('prev').onclick = () => { sel = addDays(sel,-1); render(); };
+document.getElementById('next').onclick = () => { sel = addDays(sel,1); render(); };
+document.getElementById('dlabel').onclick = () => { sel = iso(new Date()); render(); };
+document.addEventListener('keydown', e => {
+  if (e.key==='ArrowLeft') document.getElementById('prev').click();
+  if (e.key==='ArrowRight') document.getElementById('next').click();
+  if (e.key==='t' || e.key==='Home') document.getElementById('dlabel').click();
+});
+
+function tick(){
+  const n = new Date();
+  document.getElementById('clk').textContent = n.toLocaleTimeString('fr-FR',{hour:'2-digit',minute:'2-digit'});
+  document.getElementById('clkd').textContent = n.toLocaleDateString('fr-FR',{weekday:'short',day:'numeric',month:'short'});
+}
+tick(); setInterval(tick, 10000);
+
+// Données fraîches depuis le serveur (sinon on garde la version embarquée → marche hors-ligne / file://)
+async function refresh(){
+  try {
+    const r = await fetch('data/cockpit.json?t=' + Date.now(), {cache:'no-store'});
+    if (r.ok) DATA = await r.json();
+  } catch(e) {}
+  render();
+}
+render(); refresh(); setInterval(refresh, 30*60*1000);
+
+// Pull-to-refresh (tactile + souris), flèche seule
+(function(){
+  const el = document.getElementById('ptr'); let y0 = null, dy = 0;
+  const start = y => { if (window.scrollY <= 0) { y0 = y; dy = 0; } };
+  const move = y => { if (y0 === null) return; dy = Math.max(0, y - y0);
+    el.style.opacity = Math.min(1, dy/80); el.style.transform = `translateX(-50%) translateY(${Math.min(dy,90)/2}px) rotate(${dy*3}deg)`; };
+  const end = async () => { if (y0 === null) return; y0 = null;
+    if (dy > 80) { el.classList.add('spin'); if (navigator.vibrate) navigator.vibrate(12); await refresh(); }
+    el.classList.remove('spin'); el.style.opacity = 0; el.style.transform = 'translateX(-50%)'; };
+  addEventListener('touchstart', e => start(e.touches[0].clientY), {passive:true});
+  addEventListener('touchmove', e => move(e.touches[0].clientY), {passive:true});
+  addEventListener('touchend', end);
+  addEventListener('mousedown', e => { if (!e.target.closest('a,button,.tap')) start(e.clientY); });
+  addEventListener('mousemove', e => { if (e.buttons) move(e.clientY); });
+  addEventListener('mouseup', end);
+})();
+</script>
+</body>
+</html>
