@@ -1,92 +1,9 @@
 {
  "version": 1,
- "generatedAt": "2026-11-30T18:30+01:00",
+ "generatedAt": "2026-12-01T06:30+01:00",
  "planningUntil": "2027-01-01",
  "semester": "Semestre d'Hiver 2026–2027",
  "days": {
-  "2026-11-23": {
-   "me": {
-    "am": [
-     "Consultation",
-     "UCSA",
-     "Staff RCP Méta OS"
-    ],
-    "pm": [
-     "TDM Ollier 4 (SAU)",
-     "TDM Ollier 3"
-    ]
-   },
-   "garde": {
-    "senior": "Pradier",
-    "seniorIsMe": false,
-    "nature": "Jour semaine",
-    "interne": "Dina"
-   },
-   "holiday": "",
-   "events": [],
-   "internes": {
-    "am": [
-     {
-      "poste": "ECHO",
-      "interne": "Gabriel"
-     },
-     {
-      "poste": "TDM SAU",
-      "interne": "Noé"
-     },
-     {
-      "poste": "TDM SAU",
-      "interne": "Marwane"
-     },
-     {
-      "poste": "1/2 journée libre",
-      "interne": "Milan"
-     },
-     {
-      "poste": "RG",
-      "interne": "Nathanaël"
-     },
-     {
-      "poste": "GESTES (C)",
-      "interne": "Oussama"
-     }
-    ],
-    "pm": [
-     {
-      "poste": "1/2 journée libre",
-      "interne": "Gabriel"
-     },
-     {
-      "poste": "IRM",
-      "interne": "Noé"
-     },
-     {
-      "poste": "TDM OLLIER DIAG",
-      "interne": "Marwane"
-     },
-     {
-      "poste": "TDM SAU",
-      "interne": "Milan"
-     },
-     {
-      "poste": "RG",
-      "interne": "Nathanaël"
-     },
-     {
-      "poste": "1/2 journée libre",
-      "interne": "Oussama"
-     },
-     {
-      "poste": "GESTES (C)",
-      "interne": "FERMÉ"
-     },
-     {
-      "poste": "ECHO",
-      "interne": "FERMÉ"
-     }
-    ]
-   }
-  },
   "2026-11-24": {
    "me": {
     "am": [
@@ -4733,6 +4650,24 @@
     "seniorIsMe": false,
     "nature": "Samedi garde",
     "interne": "Ismaël"
+   },
+   "holiday": "",
+   "events": [],
+   "internes": {
+    "am": [],
+    "pm": []
+   }
+  },
+  "2027-02-14": {
+   "me": {
+    "am": [],
+    "pm": []
+   },
+   "garde": {
+    "senior": "Russomando",
+    "seniorIsMe": false,
+    "nature": "Dimanche / Férié",
+    "interne": "Gabriel COTTIN"
    },
    "holiday": "",
    "events": [],
