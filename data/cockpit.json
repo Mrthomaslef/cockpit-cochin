@@ -1,106 +1,9 @@
 {
  "version": 1,
- "generatedAt": "2026-12-01T18:30+01:00",
+ "generatedAt": "2026-12-02T06:30+01:00",
  "planningUntil": "2027-01-01",
  "semester": "Semestre d'Hiver 2026–2027",
  "days": {
-  "2026-11-24": {
-   "me": {
-    "am": [
-     "TDM Achard 1"
-    ],
-    "pm": [
-     "TDM Achard 1"
-    ]
-   },
-   "garde": {
-    "senior": "Dohan",
-    "seniorIsMe": false,
-    "nature": "Jour semaine",
-    "interne": "Thomas"
-   },
-   "holiday": "",
-   "events": [
-    {
-     "kind": "cas_mardi",
-     "text": "Cas du mardi — Marwane"
-    },
-    {
-     "kind": "cours_internes",
-     "text": "Cours des internes — Dr Wassef KHALED : IRM Fat Sat"
-    }
-   ],
-   "internes": {
-    "am": [
-     {
-      "poste": "1/2 journée libre",
-      "interne": "Gabriel"
-     },
-     {
-      "poste": "TDM SAU",
-      "interne": "Noé"
-     },
-     {
-      "poste": "SCAN ACHARD",
-      "interne": "Marwane"
-     },
-     {
-      "poste": "IRM 1,5T",
-      "interne": "Milan"
-     },
-     {
-      "poste": "IRM 3T",
-      "interne": "Nathanaël"
-     },
-     {
-      "poste": "1/2 journée libre",
-      "interne": "Oussama"
-     },
-     {
-      "poste": "ECHO",
-      "interne": "FERMÉ"
-     },
-     {
-      "poste": "GESTES (C)",
-      "interne": "FERMÉ"
-     }
-    ],
-    "pm": [
-     {
-      "poste": "LECTURE",
-      "interne": "Gabriel"
-     },
-     {
-      "poste": "SCAN ACHARD",
-      "interne": "Noé"
-     },
-     {
-      "poste": "CONSULTATION",
-      "interne": "Marwane"
-     },
-     {
-      "poste": "LECTURE",
-      "interne": "Milan"
-     },
-     {
-      "poste": "TDM SAU",
-      "interne": "Nathanaël"
-     },
-     {
-      "poste": "LECTURE",
-      "interne": "Oussama"
-     },
-     {
-      "poste": "GESTES (C)",
-      "interne": "FERMÉ"
-     },
-     {
-      "poste": "ECHO",
-      "interne": "FERMÉ"
-     }
-    ]
-   }
-  },
   "2026-11-25": {
    "me": {
     "am": [
@@ -4674,6 +4577,74 @@
    "internes": {
     "am": [],
     "pm": []
+   }
+  },
+  "2027-02-15": {
+   "me": {
+    "am": [],
+    "pm": []
+   },
+   "garde": {
+    "senior": "Lo Tito",
+    "seniorIsMe": false,
+    "nature": "Jour semaine",
+    "interne": "PM"
+   },
+   "holiday": "",
+   "events": [],
+   "internes": {
+    "am": [
+     {
+      "poste": "RG",
+      "interne": "Gabriel"
+     },
+     {
+      "poste": "1/2 journée libre",
+      "interne": "Noé"
+     },
+     {
+      "poste": "TDM SAU",
+      "interne": "Marwane"
+     },
+     {
+      "poste": "1/2 journée libre",
+      "interne": "Milan"
+     },
+     {
+      "poste": "ECHO",
+      "interne": "Nathanaël"
+     },
+     {
+      "poste": "1/2 journée libre",
+      "interne": "Oussama"
+     }
+    ],
+    "pm": [
+     {
+      "poste": "RG",
+      "interne": "Gabriel"
+     },
+     {
+      "poste": "IRM",
+      "interne": "Noé"
+     },
+     {
+      "poste": "1/2 journée libre",
+      "interne": "Marwane"
+     },
+     {
+      "poste": "TDM OLLIER DIAG",
+      "interne": "Milan"
+     },
+     {
+      "poste": "1/2 journée libre",
+      "interne": "Nathanaël"
+     },
+     {
+      "poste": "TDM SAU",
+      "interne": "Oussama"
+     }
+    ]
    }
   }
  }
