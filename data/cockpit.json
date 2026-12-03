@@ -1,90 +1,9 @@
 {
  "version": 1,
- "generatedAt": "2026-12-02T18:30+01:00",
+ "generatedAt": "2026-12-03T06:30+01:00",
  "planningUntil": "2027-01-01",
  "semester": "Semestre d'Hiver 2026–2027",
  "days": {
-  "2026-11-25": {
-   "me": {
-    "am": [
-     "Gestes (C)",
-     "TDM Ollier 4 (SAU)"
-    ],
-    "pm": [
-     "TDM Ollier 4 (SAU)",
-     "Consultation"
-    ]
-   },
-   "garde": {
-    "senior": "Chassagnon",
-    "seniorIsMe": false,
-    "nature": "Jour semaine",
-    "interne": "PM"
-   },
-   "holiday": "",
-   "events": [
-    {
-     "kind": "meeting",
-     "text": "18h00 – 20h00 · Bone Club Cochin — Novembre",
-     "where": "Amphithéâtre Luton (Cochin)",
-     "mandatory": true
-    }
-   ],
-   "internes": {
-    "am": [
-     {
-      "poste": "IRM 3T",
-      "interne": "Gabriel"
-     },
-     {
-      "poste": "1/2 journée libre",
-      "interne": "Noé"
-     },
-     {
-      "poste": "GESTES (C)",
-      "interne": "Marwane"
-     },
-     {
-      "poste": "TDM OLLIER DIAG",
-      "interne": "Milan"
-     },
-     {
-      "poste": "TDM SAU",
-      "interne": "Nathanaël"
-     },
-     {
-      "poste": "IRM 1,5T",
-      "interne": "Oussama"
-     }
-    ],
-    "pm": [
-     {
-      "poste": "GESTES (C)",
-      "interne": "Gabriel"
-     },
-     {
-      "poste": "SCAN ACHARD",
-      "interne": "Noé"
-     },
-     {
-      "poste": "1/2 journée libre",
-      "interne": "Marwane"
-     },
-     {
-      "poste": "ECHO",
-      "interne": "Milan"
-     },
-     {
-      "poste": "IRM",
-      "interne": "Nathanaël"
-     },
-     {
-      "poste": "TDM SAU",
-      "interne": "Oussama"
-     }
-    ]
-   }
-  },
   "2026-11-26": {
    "me": {
     "am": [
@@ -4642,6 +4561,83 @@
      },
      {
       "poste": "TDM SAU",
+      "interne": "Oussama"
+     }
+    ]
+   }
+  },
+  "2027-02-16": {
+   "me": {
+    "am": [],
+    "pm": []
+   },
+   "garde": {
+    "senior": "Dohan",
+    "seniorIsMe": false,
+    "nature": "Jour semaine",
+    "interne": "Milan KORSEC"
+   },
+   "holiday": "",
+   "events": [
+    {
+     "kind": "cas_mardi",
+     "text": "Cas du mardi — Nathanaël"
+    },
+    {
+     "kind": "cours_internes",
+     "text": "Cours des internes — Dr Étienne PLUOT : Instabilité de l'épaule"
+    }
+   ],
+   "internes": {
+    "am": [
+     {
+      "poste": "1/2 journée libre",
+      "interne": "Gabriel"
+     },
+     {
+      "poste": "TDM SAU",
+      "interne": "Noé"
+     },
+     {
+      "poste": "GESTES (C)",
+      "interne": "Marwane"
+     },
+     {
+      "poste": "ECHO",
+      "interne": "Milan"
+     },
+     {
+      "poste": "IRM 3T",
+      "interne": "Nathanaël"
+     },
+     {
+      "poste": "IRM 1,5T",
+      "interne": "Oussama"
+     }
+    ],
+    "pm": [
+     {
+      "poste": "TDM SAU",
+      "interne": "Gabriel"
+     },
+     {
+      "poste": "GESTES (C)",
+      "interne": "Noé"
+     },
+     {
+      "poste": "SCAN ACHARD",
+      "interne": "Marwane"
+     },
+     {
+      "poste": "CONSULTATION",
+      "interne": "Milan"
+     },
+     {
+      "poste": "LECTURE",
+      "interne": "Nathanaël"
+     },
+     {
+      "poste": "ECHO",
       "interne": "Oussama"
      }
     ]
