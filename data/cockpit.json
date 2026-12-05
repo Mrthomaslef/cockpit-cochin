@@ -1,98 +1,9 @@
 {
  "version": 1,
- "generatedAt": "2026-12-04T18:30+01:00",
+ "generatedAt": "2026-12-05T06:30+01:00",
  "planningUntil": "2027-01-01",
  "semester": "Semestre d'Hiver 2026–2027",
  "days": {
-  "2026-11-27": {
-   "me": {
-    "am": [
-     "Écho (9h-12h)"
-    ],
-    "pm": []
-   },
-   "garde": {
-    "senior": "Talabard",
-    "seniorIsMe": false,
-    "nature": "Jour semaine",
-    "interne": "Nathanaël SEBBAN"
-   },
-   "holiday": "",
-   "events": [
-    {
-     "kind": "biblio_vendredi",
-     "text": "Biblio du vendredi — Oussama"
-    },
-    {
-     "kind": "meeting",
-     "text": "14h00 – 16h00 · CRA #1 — Confrontation Radio-Anapath (Novembre)",
-     "where": "Salle de Staff Radio B (Albarran -1)",
-     "mandatory": true
-    }
-   ],
-   "internes": {
-    "am": [
-     {
-      "poste": "TDM SAU",
-      "interne": "Gabriel"
-     },
-     {
-      "poste": "IRM 3T",
-      "interne": "Noé"
-     },
-     {
-      "poste": "IRM 1,5T",
-      "interne": "Marwane"
-     },
-     {
-      "poste": "GESTES (C)",
-      "interne": "Milan"
-     },
-     {
-      "poste": "1/2 journée libre",
-      "interne": "Nathanaël"
-     },
-     {
-      "poste": "ECHO",
-      "interne": "Oussama"
-     }
-    ],
-    "pm": [
-     {
-      "poste": "LECTURE",
-      "interne": "Gabriel"
-     },
-     {
-      "poste": "SCAN ACHARD",
-      "interne": "Noé"
-     },
-     {
-      "poste": "TDM SAU",
-      "interne": "Marwane"
-     },
-     {
-      "poste": "CONSULTATION",
-      "interne": "Milan"
-     },
-     {
-      "poste": "LECTURE",
-      "interne": "Nathanaël"
-     },
-     {
-      "poste": "LECTURE",
-      "interne": "Oussama"
-     },
-     {
-      "poste": "GESTES (C)",
-      "interne": "FERMÉ"
-     },
-     {
-      "poste": "IRM",
-      "interne": "FERMÉ"
-     }
-    ]
-   }
-  },
   "2026-11-28": {
    "me": {
     "am": [],
@@ -4630,6 +4541,74 @@
      },
      {
       "poste": "IRM",
+      "interne": "Oussama"
+     }
+    ]
+   }
+  },
+  "2027-02-18": {
+   "me": {
+    "am": [],
+    "pm": []
+   },
+   "garde": {
+    "senior": "Lecomte",
+    "seniorIsMe": false,
+    "nature": "Jour semaine",
+    "interne": "Nathanaël SEBBAN"
+   },
+   "holiday": "",
+   "events": [],
+   "internes": {
+    "am": [
+     {
+      "poste": "ECHO",
+      "interne": "Gabriel"
+     },
+     {
+      "poste": "TDM SAU",
+      "interne": "Noé"
+     },
+     {
+      "poste": "1/2 journée libre",
+      "interne": "Marwane"
+     },
+     {
+      "poste": "TDM SAU",
+      "interne": "Milan"
+     },
+     {
+      "poste": "1/2 journée libre",
+      "interne": "Nathanaël"
+     },
+     {
+      "poste": "GESTES (C)",
+      "interne": "Oussama"
+     }
+    ],
+    "pm": [
+     {
+      "poste": "1/2 journée libre",
+      "interne": "Gabriel"
+     },
+     {
+      "poste": "1/2 journée libre",
+      "interne": "Noé"
+     },
+     {
+      "poste": "IRM",
+      "interne": "Marwane"
+     },
+     {
+      "poste": "1/2 journée libre",
+      "interne": "Milan"
+     },
+     {
+      "poste": "TDM SAU",
+      "interne": "Nathanaël"
+     },
+     {
+      "poste": "1/2 journée libre",
       "interne": "Oussama"
      }
     ]
