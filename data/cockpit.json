@@ -1,27 +1,9 @@
 {
  "version": 1,
- "generatedAt": "2026-12-05T18:30+01:00",
+ "generatedAt": "2026-12-06T06:30+01:00",
  "planningUntil": "2027-01-01",
  "semester": "Semestre d'Hiver 2026–2027",
  "days": {
-  "2026-11-28": {
-   "me": {
-    "am": [],
-    "pm": []
-   },
-   "garde": {
-    "senior": "Lefevre",
-    "seniorIsMe": true,
-    "nature": "Samedi garde",
-    "interne": "Antoine"
-   },
-   "holiday": "",
-   "events": [],
-   "internes": {
-    "am": [],
-    "pm": []
-   }
-  },
   "2026-11-29": {
    "me": {
     "am": [],
@@ -4610,6 +4592,83 @@
      {
       "poste": "1/2 journée libre",
       "interne": "Oussama"
+     }
+    ]
+   }
+  },
+  "2027-02-19": {
+   "me": {
+    "am": [],
+    "pm": []
+   },
+   "garde": {
+    "senior": "Talabard",
+    "seniorIsMe": false,
+    "nature": "Jour semaine",
+    "interne": "Thomas"
+   },
+   "holiday": "",
+   "events": [
+    {
+     "kind": "biblio_vendredi",
+     "text": "Biblio du vendredi — Milan"
+    }
+   ],
+   "internes": {
+    "am": [
+     {
+      "poste": "TDM SAU",
+      "interne": "Gabriel"
+     },
+     {
+      "poste": "IRM 3T",
+      "interne": "Noé"
+     },
+     {
+      "poste": "IRM 1,5T",
+      "interne": "Marwane"
+     },
+     {
+      "poste": "GESTES (C)",
+      "interne": "Milan"
+     },
+     {
+      "poste": "RG",
+      "interne": "Nathanaël"
+     },
+     {
+      "poste": "ECHO",
+      "interne": "Oussama"
+     }
+    ],
+    "pm": [
+     {
+      "poste": "CONSULTATION",
+      "interne": "Gabriel"
+     },
+     {
+      "poste": "TDM SAU",
+      "interne": "Noé"
+     },
+     {
+      "poste": "LECTURE",
+      "interne": "Marwane"
+     },
+     {
+      "poste": "TDM SAU",
+      "interne": "Milan"
+     },
+     {
+      "poste": "RG",
+      "interne": "Nathanaël"
+     },
+     {
+      "poste": "SCAN ACHARD",
+      "interne": "Oussama"
+     },
+     {
+      "poste": "IRM",
+      "interne": "FERMÉ"
      }
     ]
    }
