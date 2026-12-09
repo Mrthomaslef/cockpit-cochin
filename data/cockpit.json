@@ -1,94 +1,9 @@
 {
  "version": 1,
- "generatedAt": "2026-12-08T18:30+01:00",
+ "generatedAt": "2026-12-09T06:30+01:00",
  "planningUntil": "2027-01-01",
  "semester": "Semestre d'Hiver 2026–2027",
  "days": {
-  "2026-12-01": {
-   "me": {
-    "am": [
-     "TDM Achard 1"
-    ],
-    "pm": [
-     "TDM Achard 1"
-    ]
-   },
-   "garde": {
-    "senior": "Barat",
-    "seniorIsMe": false,
-    "nature": "Jour semaine",
-    "interne": "Anna"
-   },
-   "holiday": "",
-   "events": [
-    {
-     "kind": "cas_mardi",
-     "text": "Cas du mardi — Milan"
-    },
-    {
-     "kind": "cours_internes",
-     "text": "Cours des internes — Dr Éric PESSIS : Ménisques 1"
-    }
-   ],
-   "internes": {
-    "am": [
-     {
-      "poste": "1/2 journée libre",
-      "interne": "Gabriel"
-     },
-     {
-      "poste": "TDM SAU",
-      "interne": "Noé"
-     },
-     {
-      "poste": "IRM 3T",
-      "interne": "Marwane"
-     },
-     {
-      "poste": "IRM 1,5T",
-      "interne": "Milan"
-     },
-     {
-      "poste": "SCAN ACHARD",
-      "interne": "Nathanaël"
-     },
-     {
-      "poste": "GESTES (C)",
-      "interne": "Oussama"
-     },
-     {
-      "poste": "ECHO",
-      "interne": "FERMÉ"
-     }
-    ],
-    "pm": [
-     {
-      "poste": "SCAN ACHARD",
-      "interne": "Gabriel"
-     },
-     {
-      "poste": "ECHO",
-      "interne": "Noé"
-     },
-     {
-      "poste": "LECTURE",
-      "interne": "Marwane"
-     },
-     {
-      "poste": "GESTES (C)",
-      "interne": "Milan"
-     },
-     {
-      "poste": "CONSULTATION",
-      "interne": "Nathanaël"
-     },
-     {
-      "poste": "TDM SAU",
-      "interne": "Oussama"
-     }
-    ]
-   }
-  },
   "2026-12-02": {
    "me": {
     "am": [
@@ -379,7 +294,7 @@
    "internes": {
     "am": [
      {
-      "poste": "GESTES (C)",
+      "poste": "ECHO",
       "interne": "Gabriel"
      },
      {
@@ -387,7 +302,7 @@
       "interne": "Noé"
      },
      {
-      "poste": "ECHO",
+      "poste": "GESTES (C)",
       "interne": "Marwane"
      },
      {
@@ -562,7 +477,7 @@
       "interne": "Nathanaël"
      },
      {
-      "poste": "TDM OLLIER DIAG",
+      "poste": "ECHO",
       "interne": "Oussama"
      }
     ],
@@ -572,11 +487,11 @@
       "interne": "Gabriel"
      },
      {
-      "poste": "SCAN ACHARD",
+      "poste": "GESTES (C)",
       "interne": "Noé"
      },
      {
-      "poste": "GESTES (C)",
+      "poste": "ECHO",
       "interne": "Marwane"
      },
      {
@@ -588,7 +503,7 @@
       "interne": "Nathanaël"
      },
      {
-      "poste": "ECHO",
+      "poste": "SCAN ACHARD",
       "interne": "Oussama"
      }
     ]
@@ -672,7 +587,9 @@
   },
   "2026-12-11": {
    "me": {
-    "am": [],
+    "am": [
+     "Écho (9h-12h)"
+    ],
     "pm": []
    },
    "garde": {
@@ -699,7 +616,7 @@
       "interne": "Noé"
      },
      {
-      "poste": "IRM 1,5T",
+      "poste": "ECHO",
       "interne": "Marwane"
      },
      {
@@ -711,7 +628,7 @@
       "interne": "Nathanaël"
      },
      {
-      "poste": "ECHO",
+      "poste": "IRM 1,5T",
       "interne": "Oussama"
      }
     ],
@@ -806,7 +723,7 @@
       "interne": "Gabriel"
      },
      {
-      "poste": "TDM SAU",
+      "poste": "ECHO",
       "interne": "Noé"
      },
      {
@@ -848,11 +765,11 @@
       "interne": "Milan"
      },
      {
-      "poste": "IRM",
+      "poste": "TDM OLLIER DIAG",
       "interne": "Nathanaël"
      },
      {
-      "poste": "TDM OLLIER DIAG",
+      "poste": "IRM",
       "interne": "Oussama"
      }
     ]
@@ -913,7 +830,7 @@
     ],
     "pm": [
      {
-      "poste": "SCAN ACHARD",
+      "poste": "ECHO",
       "interne": "Gabriel"
      },
      {
@@ -921,11 +838,11 @@
       "interne": "Noé"
      },
      {
-      "poste": "ECHO",
+      "poste": "GESTES (C)",
       "interne": "Marwane"
      },
      {
-      "poste": "GESTES (C)",
+      "poste": "SCAN ACHARD",
       "interne": "Milan"
      },
      {
@@ -960,19 +877,19 @@
    "internes": {
     "am": [
      {
-      "poste": "TDM OLLIER DIAG",
+      "poste": "IRM 3T",
       "interne": "Gabriel"
      },
      {
-      "poste": "TDM OLLIER DIAG",
+      "poste": "ECHO",
       "interne": "Noé"
      },
      {
-      "poste": "GESTES (C)",
+      "poste": "IRM 1,5T",
       "interne": "Marwane"
      },
      {
-      "poste": "IRM 3T",
+      "poste": "GESTES (C)",
       "interne": "Milan"
      },
      {
@@ -980,17 +897,17 @@
       "interne": "Nathanaël"
      },
      {
-      "poste": "IRM 1,5T",
+      "poste": "TDM OLLIER DIAG",
       "interne": "Oussama"
      }
     ],
     "pm": [
      {
-      "poste": "IRM",
+      "poste": "SCAN ACHARD",
       "interne": "Gabriel"
      },
      {
-      "poste": "SCAN ACHARD",
+      "poste": "IRM",
       "interne": "Noé"
      },
      {
@@ -1090,7 +1007,9 @@
   },
   "2026-12-18": {
    "me": {
-    "am": [],
+    "am": [
+     "Écho (9h-12h)"
+    ],
     "pm": [
      "IRM"
     ]
@@ -1115,7 +1034,7 @@
       "interne": "Gabriel"
      },
      {
-      "poste": "IRM 1,5T",
+      "poste": "IRM 3T",
       "interne": "Noé"
      },
      {
@@ -1127,11 +1046,11 @@
       "interne": "Milan"
      },
      {
-      "poste": "IRM 3T",
+      "poste": "IRM 1,5T",
       "interne": "Nathanaël"
      },
      {
-      "poste": "IRM 1,5T",
+      "poste": "ECHO",
       "interne": "Oussama"
      }
     ],
@@ -1141,7 +1060,7 @@
       "interne": "Gabriel"
      },
      {
-      "poste": "LECTURE",
+      "poste": "TDM SAU",
       "interne": "Noé"
      },
      {
@@ -1222,7 +1141,7 @@
    "internes": {
     "am": [
      {
-      "poste": "1/2 journée libre",
+      "poste": "TDM SAU",
       "interne": "Gabriel"
      },
      {
@@ -1230,7 +1149,7 @@
       "interne": "Noé"
      },
      {
-      "poste": "TDM SAU",
+      "poste": "1/2 journée libre",
       "interne": "Marwane"
      },
      {
@@ -1246,13 +1165,17 @@
       "interne": "Oussama"
      },
      {
+      "poste": "ECHO",
+      "interne": "FERMÉ"
+     },
+     {
       "poste": "GESTES (C)",
       "interne": "FERMÉ"
      }
     ],
     "pm": [
      {
-      "poste": "TDM SAU",
+      "poste": "1/2 journée libre",
       "interne": "Gabriel"
      },
      {
@@ -1260,15 +1183,15 @@
       "interne": "Noé"
      },
      {
-      "poste": "1/2 journée libre",
+      "poste": "TDM OLLIER DIAG",
       "interne": "Marwane"
      },
      {
-      "poste": "TDM OLLIER DIAG",
+      "poste": "IRM",
       "interne": "Milan"
      },
      {
-      "poste": "IRM",
+      "poste": "TDM SAU",
       "interne": "Nathanaël"
      },
      {
@@ -1298,7 +1221,7 @@
    "internes": {
     "am": [
      {
-      "poste": "1/2 journée libre",
+      "poste": "IRM 1,5T",
       "interne": "Gabriel"
      },
      {
@@ -1306,20 +1229,24 @@
       "interne": "Noé"
      },
      {
-      "poste": "IRM 1,5T",
+      "poste": "IRM 3T",
       "interne": "Marwane"
      },
      {
-      "poste": "IRM 3T",
+      "poste": "SCAN ACHARD",
       "interne": "Milan"
      },
      {
-      "poste": "SCAN ACHARD",
+      "poste": "1/2 journée libre",
       "interne": "Nathanaël"
      },
      {
-      "poste": "ECHO",
+      "poste": "1/2 journée libre",
       "interne": "Oussama"
+     },
+     {
+      "poste": "ECHO",
+      "interne": "FERMÉ"
      },
      {
       "poste": "GESTES (C)",
@@ -1328,7 +1255,7 @@
     ],
     "pm": [
      {
-      "poste": "CONSULTATION",
+      "poste": "SCAN ACHARD",
       "interne": "Gabriel"
      },
      {
@@ -1340,15 +1267,15 @@
       "interne": "Marwane"
      },
      {
-      "poste": "ECHO",
+      "poste": "TDM SAU",
       "interne": "Milan"
      },
      {
-      "poste": "TDM SAU",
+      "poste": "CONSULTATION",
       "interne": "Nathanaël"
      },
      {
-      "poste": "SCAN ACHARD",
+      "poste": "ECHO",
       "interne": "Oussama"
      },
      {
@@ -1377,7 +1304,7 @@
    "internes": {
     "am": [
      {
-      "poste": "IRM 3T",
+      "poste": "1/2 journée libre",
       "interne": "Gabriel"
      },
      {
@@ -1385,20 +1312,24 @@
       "interne": "Noé"
      },
      {
-      "poste": "TDM OLLIER DIAG",
+      "poste": "TDM SAU",
       "interne": "Marwane"
      },
      {
-      "poste": "IRM 1,5T",
+      "poste": "IRM 3T",
       "interne": "Milan"
      },
      {
-      "poste": "TDM SAU",
+      "poste": "IRM 1,5T",
       "interne": "Nathanaël"
      },
      {
-      "poste": "1/2 journée libre",
+      "poste": "TDM OLLIER DIAG",
       "interne": "Oussama"
+     },
+     {
+      "poste": "ECHO",
+      "interne": "FERMÉ"
      },
      {
       "poste": "GESTES (C)",
@@ -1461,7 +1392,7 @@
    "internes": {
     "am": [
      {
-      "poste": "ECHO",
+      "poste": "TDM SAU",
       "interne": "Gabriel"
      },
      {
@@ -1473,7 +1404,7 @@
       "interne": "Marwane"
      },
      {
-      "poste": "TDM SAU",
+      "poste": "1/2 journée libre",
       "interne": "Milan"
      },
      {
@@ -1483,6 +1414,10 @@
      {
       "poste": "SCAN ACHARD",
       "interne": "Oussama"
+     },
+     {
+      "poste": "ECHO",
+      "interne": "FERMÉ"
      },
      {
       "poste": "GESTES (C)",
@@ -1627,6 +1562,10 @@
       "interne": "Oussama"
      },
      {
+      "poste": "ECHO",
+      "interne": "FERMÉ"
+     },
+     {
       "poste": "GESTES (C)",
       "interne": "FERMÉ"
      }
@@ -1691,20 +1630,24 @@
       "interne": "Noé"
      },
      {
-      "poste": "ECHO",
+      "poste": "SCAN ACHARD",
       "interne": "Marwane"
      },
      {
-      "poste": "IRM 3T",
+      "poste": "1/2 journée libre",
       "interne": "Milan"
      },
      {
-      "poste": "SCAN ACHARD",
+      "poste": "IRM 3T",
       "interne": "Nathanaël"
      },
      {
       "poste": "RG",
       "interne": "Oussama"
+     },
+     {
+      "poste": "ECHO",
+      "interne": "FERMÉ"
      },
      {
       "poste": "GESTES (C)",
@@ -1725,11 +1668,11 @@
       "interne": "Noé"
      },
      {
-      "poste": "SCAN ACHARD",
+      "poste": "CONSULTATION",
       "interne": "Marwane"
      },
      {
-      "poste": "CONSULTATION",
+      "poste": "SCAN ACHARD",
       "interne": "Milan"
      },
      {
@@ -1785,6 +1728,10 @@
      {
       "poste": "TDM SAU",
       "interne": "Oussama"
+     },
+     {
+      "poste": "ECHO",
+      "interne": "FERMÉ"
      },
      {
       "poste": "GESTES (C)",
@@ -1873,6 +1820,10 @@
      {
       "poste": "RG",
       "interne": "Oussama"
+     },
+     {
+      "poste": "ECHO",
+      "interne": "FERMÉ"
      },
      {
       "poste": "GESTES (C)",
@@ -2078,15 +2029,15 @@
       "interne": "Noé"
      },
      {
-      "poste": "IRM 1,5T",
+      "poste": "GESTES (C)",
       "interne": "Marwane"
      },
      {
-      "poste": "GESTES (C)",
+      "poste": "IRM 3T",
       "interne": "Milan"
      },
      {
-      "poste": "IRM 3T",
+      "poste": "IRM 1,5T",
       "interne": "Nathanaël"
      },
      {
@@ -2138,15 +2089,15 @@
    "internes": {
     "am": [
      {
-      "poste": "IRM 1,5T",
+      "poste": "IRM 3T",
       "interne": "Gabriel"
      },
      {
-      "poste": "IRM 3T",
+      "poste": "IRM 1,5T",
       "interne": "Noé"
      },
      {
-      "poste": "TDM OLLIER DIAG",
+      "poste": "ECHO",
       "interne": "Marwane"
      },
      {
@@ -2154,7 +2105,7 @@
       "interne": "Milan"
      },
      {
-      "poste": "ECHO",
+      "poste": "TDM OLLIER DIAG",
       "interne": "Nathanaël"
      },
      {
@@ -2164,19 +2115,19 @@
     ],
     "pm": [
      {
-      "poste": "SCAN ACHARD",
+      "poste": "ECHO",
       "interne": "Gabriel"
      },
      {
-      "poste": "ECHO",
+      "poste": "SCAN ACHARD",
       "interne": "Noé"
      },
      {
-      "poste": "GESTES (C)",
+      "poste": "IRM",
       "interne": "Marwane"
      },
      {
-      "poste": "IRM",
+      "poste": "GESTES (C)",
       "interne": "Milan"
      },
      {
@@ -2490,7 +2441,7 @@
     ],
     "pm": [
      {
-      "poste": "LECTURE",
+      "poste": "CONSULTATION",
       "interne": "Gabriel"
      },
      {
@@ -2506,11 +2457,11 @@
       "interne": "Milan"
      },
      {
-      "poste": "CONSULTATION",
+      "poste": "ECHO",
       "interne": "Nathanaël"
      },
      {
-      "poste": "ECHO",
+      "poste": "LECTURE",
       "interne": "Oussama"
      }
     ]
@@ -2868,7 +2819,7 @@
       "interne": "Noé"
      },
      {
-      "poste": "IRM 3T",
+      "poste": "SCAN ACHARD",
       "interne": "Marwane"
      },
      {
@@ -2880,33 +2831,33 @@
       "interne": "Nathanaël"
      },
      {
-      "poste": "SCAN ACHARD",
+      "poste": "IRM 3T",
       "interne": "Oussama"
      }
     ],
     "pm": [
      {
-      "poste": "ECHO",
+      "poste": "TDM SAU",
       "interne": "Gabriel"
      },
      {
-      "poste": "LECTURE",
+      "poste": "ECHO",
       "interne": "Noé"
      },
      {
-      "poste": "CONSULTATION",
+      "poste": "GESTES (C)",
       "interne": "Marwane"
      },
      {
-      "poste": "SCAN ACHARD",
+      "poste": "LECTURE",
       "interne": "Milan"
      },
      {
-      "poste": "TDM SAU",
+      "poste": "SCAN ACHARD",
       "interne": "Nathanaël"
      },
      {
-      "poste": "GESTES (C)",
+      "poste": "CONSULTATION",
       "interne": "Oussama"
      }
     ]
@@ -2935,11 +2886,11 @@
    "internes": {
     "am": [
      {
-      "poste": "IRM 3T",
+      "poste": "IRM 1,5T",
       "interne": "Gabriel"
      },
      {
-      "poste": "IRM 1,5T",
+      "poste": "IRM 3T",
       "interne": "Noé"
      },
      {
@@ -2947,25 +2898,25 @@
       "interne": "Marwane"
      },
      {
-      "poste": "GESTES (C)",
+      "poste": "TDM SAU",
       "interne": "Milan"
      },
      {
-      "poste": "ECHO",
+      "poste": "GESTES (C)",
       "interne": "Nathanaël"
      },
      {
-      "poste": "TDM SAU",
+      "poste": "ECHO",
       "interne": "Oussama"
      }
     ],
     "pm": [
      {
-      "poste": "TDM SAU",
+      "poste": "ECHO",
       "interne": "Gabriel"
      },
      {
-      "poste": "ECHO",
+      "poste": "SCAN ACHARD",
       "interne": "Noé"
      },
      {
@@ -2977,7 +2928,7 @@
       "interne": "Milan"
      },
      {
-      "poste": "SCAN ACHARD",
+      "poste": "TDM SAU",
       "interne": "Nathanaël"
      },
      {
@@ -3019,11 +2970,11 @@
       "interne": "Milan"
      },
      {
-      "poste": "TDM SAU",
+      "poste": "ECHO",
       "interne": "Nathanaël"
      },
      {
-      "poste": "ECHO",
+      "poste": "TDM SAU",
       "interne": "Oussama"
      }
     ],
@@ -3118,11 +3069,11 @@
       "interne": "Milan"
      },
      {
-      "poste": "GESTES (C)",
+      "poste": "SCAN ACHARD",
       "interne": "Nathanaël"
      },
      {
-      "poste": "SCAN ACHARD",
+      "poste": "GESTES (C)",
       "interne": "Oussama"
      },
      {
@@ -3269,11 +3220,11 @@
       "interne": "Noé"
      },
      {
-      "poste": "IRM 3T",
+      "poste": "IRM 1,5T",
       "interne": "Marwane"
      },
      {
-      "poste": "IRM 1,5T",
+      "poste": "IRM 3T",
       "interne": "Milan"
      },
      {
@@ -3295,11 +3246,11 @@
       "interne": "Noé"
      },
      {
-      "poste": "SCAN ACHARD",
+      "poste": "CONSULTATION",
       "interne": "Marwane"
      },
      {
-      "poste": "CONSULTATION",
+      "poste": "SCAN ACHARD",
       "interne": "Milan"
      },
      {
@@ -3337,25 +3288,25 @@
       "interne": "Noé"
      },
      {
-      "poste": "ECHO",
+      "poste": "TDM SAU",
       "interne": "Marwane"
      },
      {
-      "poste": "TDM OLLIER DIAG",
+      "poste": "IRM 1,5T",
       "interne": "Milan"
      },
      {
-      "poste": "IRM 1,5T",
+      "poste": "TDM OLLIER DIAG",
       "interne": "Nathanaël"
      },
      {
-      "poste": "TDM SAU",
+      "poste": "ECHO",
       "interne": "Oussama"
      }
     ],
     "pm": [
      {
-      "poste": "SCAN ACHARD",
+      "poste": "ECHO",
       "interne": "Gabriel"
      },
      {
@@ -3363,7 +3314,7 @@
       "interne": "Noé"
      },
      {
-      "poste": "GESTES (C)",
+      "poste": "SCAN ACHARD",
       "interne": "Marwane"
      },
      {
@@ -3375,7 +3326,7 @@
       "interne": "Nathanaël"
      },
      {
-      "poste": "ECHO",
+      "poste": "GESTES (C)",
       "interne": "Oussama"
      }
     ]
@@ -3397,7 +3348,7 @@
    "internes": {
     "am": [
      {
-      "poste": "TDM SAU",
+      "poste": "GESTES (C)",
       "interne": "Gabriel"
      },
      {
@@ -3417,7 +3368,7 @@
       "interne": "Nathanaël"
      },
      {
-      "poste": "GESTES (C)",
+      "poste": "TDM SAU",
       "interne": "Oussama"
      }
     ],
@@ -3470,7 +3421,7 @@
    "internes": {
     "am": [
      {
-      "poste": "ECHO",
+      "poste": "IRM 3T",
       "interne": "Gabriel"
      },
      {
@@ -3490,17 +3441,17 @@
       "interne": "Nathanaël"
      },
      {
-      "poste": "IRM 3T",
+      "poste": "ECHO",
       "interne": "Oussama"
      }
     ],
     "pm": [
      {
-      "poste": "CONSULTATION",
+      "poste": "SCAN ACHARD",
       "interne": "Gabriel"
      },
      {
-      "poste": "SCAN ACHARD",
+      "poste": "LECTURE",
       "interne": "Noé"
      },
      {
@@ -3512,7 +3463,7 @@
       "interne": "Milan"
      },
      {
-      "poste": "LECTURE",
+      "poste": "CONSULTATION",
       "interne": "Nathanaël"
      },
      {
@@ -3677,11 +3628,11 @@
     ],
     "pm": [
      {
-      "poste": "ECHO",
+      "poste": "LECTURE",
       "interne": "Gabriel"
      },
      {
-      "poste": "LECTURE",
+      "poste": "ECHO",
       "interne": "Noé"
      },
      {
@@ -3723,11 +3674,11 @@
       "interne": "Gabriel"
      },
      {
-      "poste": "ECHO",
+      "poste": "TDM OLLIER DIAG",
       "interne": "Noé"
      },
      {
-      "poste": "IRM 1,5T",
+      "poste": "IRM 3T",
       "interne": "Marwane"
      },
      {
@@ -3735,11 +3686,11 @@
       "interne": "Milan"
      },
      {
-      "poste": "IRM 3T",
+      "poste": "IRM 1,5T",
       "interne": "Nathanaël"
      },
      {
-      "poste": "TDM OLLIER DIAG",
+      "poste": "ECHO",
       "interne": "Oussama"
      }
     ],
@@ -3753,7 +3704,7 @@
       "interne": "Noé"
      },
      {
-      "poste": "SCAN ACHARD",
+      "poste": "ECHO",
       "interne": "Marwane"
      },
      {
@@ -3761,7 +3712,7 @@
       "interne": "Milan"
      },
      {
-      "poste": "ECHO",
+      "poste": "SCAN ACHARD",
       "interne": "Nathanaël"
      },
      {
@@ -3787,7 +3738,7 @@
    "internes": {
     "am": [
      {
-      "poste": "ECHO",
+      "poste": "SCAN ACHARD",
       "interne": "Gabriel"
      },
      {
@@ -3799,11 +3750,11 @@
       "interne": "Marwane"
      },
      {
-      "poste": "SCAN ACHARD",
+      "poste": "GESTES (C)",
       "interne": "Milan"
      },
      {
-      "poste": "GESTES (C)",
+      "poste": "ECHO",
       "interne": "Nathanaël"
      },
      {
@@ -3860,7 +3811,7 @@
    "internes": {
     "am": [
      {
-      "poste": "IRM 1,5T",
+      "poste": "TDM SAU",
       "interne": "Gabriel"
      },
      {
@@ -3868,7 +3819,7 @@
       "interne": "Noé"
      },
      {
-      "poste": "TDM SAU",
+      "poste": "IRM 1,5T",
       "interne": "Marwane"
      },
      {
@@ -4125,21 +4076,21 @@
       "interne": "Marwane"
      },
      {
-      "poste": "ECHO",
+      "poste": "IRM 1,5T",
       "interne": "Milan"
      },
      {
-      "poste": "TDM OLLIER DIAG",
+      "poste": "ECHO",
       "interne": "Nathanaël"
      },
      {
-      "poste": "IRM 1,5T",
+      "poste": "TDM OLLIER DIAG",
       "interne": "Oussama"
      }
     ],
     "pm": [
      {
-      "poste": "GESTES (C)",
+      "poste": "IRM",
       "interne": "Gabriel"
      },
      {
@@ -4155,7 +4106,7 @@
       "interne": "Milan"
      },
      {
-      "poste": "IRM",
+      "poste": "GESTES (C)",
       "interne": "Nathanaël"
      },
      {
@@ -4443,7 +4394,7 @@
       "interne": "Noé"
      },
      {
-      "poste": "IRM 3T",
+      "poste": "ECHO",
       "interne": "Marwane"
      },
      {
@@ -4451,11 +4402,11 @@
       "interne": "Milan"
      },
      {
-      "poste": "ECHO",
+      "poste": "IRM 1,5T",
       "interne": "Nathanaël"
      },
      {
-      "poste": "IRM 1,5T",
+      "poste": "IRM 3T",
       "interne": "Oussama"
      }
     ],
@@ -4503,11 +4454,11 @@
    "internes": {
     "am": [
      {
-      "poste": "IRM 1,5T",
+      "poste": "ECHO",
       "interne": "Gabriel"
      },
      {
-      "poste": "IRM 3T",
+      "poste": "IRM 1,5T",
       "interne": "Noé"
      },
      {
@@ -4519,7 +4470,7 @@
       "interne": "Milan"
      },
      {
-      "poste": "ECHO",
+      "poste": "IRM 3T",
       "interne": "Nathanaël"
      },
      {
@@ -4529,11 +4480,11 @@
     ],
     "pm": [
      {
-      "poste": "ECHO",
+      "poste": "SCAN ACHARD",
       "interne": "Gabriel"
      },
      {
-      "poste": "SCAN ACHARD",
+      "poste": "ECHO",
       "interne": "Noé"
      },
      {
@@ -4571,7 +4522,7 @@
    "internes": {
     "am": [
      {
-      "poste": "TDM SAU",
+      "poste": "ECHO",
       "interne": "Gabriel"
      },
      {
@@ -4583,7 +4534,7 @@
       "interne": "Marwane"
      },
      {
-      "poste": "ECHO",
+      "poste": "TDM SAU",
       "interne": "Milan"
      },
      {
@@ -4734,6 +4685,74 @@
    "internes": {
     "am": [],
     "pm": []
+   }
+  },
+  "2027-02-22": {
+   "me": {
+    "am": [],
+    "pm": []
+   },
+   "garde": {
+    "senior": "Pradier",
+    "seniorIsMe": false,
+    "nature": "Jour semaine",
+    "interne": "Marwane HAMMAMI"
+   },
+   "holiday": "",
+   "events": [],
+   "internes": {
+    "am": [
+     {
+      "poste": "TDM SAU",
+      "interne": "Gabriel"
+     },
+     {
+      "poste": "TDM SAU",
+      "interne": "Noé"
+     },
+     {
+      "poste": "GESTES (C)",
+      "interne": "Marwane"
+     },
+     {
+      "poste": "ECHO",
+      "interne": "Milan"
+     },
+     {
+      "poste": "1/2 journée libre",
+      "interne": "Nathanaël"
+     },
+     {
+      "poste": "1/2 journée libre",
+      "interne": "Oussama"
+     }
+    ],
+    "pm": [
+     {
+      "poste": "TDM OLLIER DIAG",
+      "interne": "Gabriel"
+     },
+     {
+      "poste": "1/2 journée libre",
+      "interne": "Noé"
+     },
+     {
+      "poste": "1/2 journée libre",
+      "interne": "Marwane"
+     },
+     {
+      "poste": "1/2 journée libre",
+      "interne": "Milan"
+     },
+     {
+      "poste": "TDM SAU",
+      "interne": "Nathanaël"
+     },
+     {
+      "poste": "IRM",
+      "interne": "Oussama"
+     }
+    ]
    }
   }
  }
