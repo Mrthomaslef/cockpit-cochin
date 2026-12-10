@@ -1,83 +1,9 @@
 {
  "version": 1,
- "generatedAt": "2026-12-09T18:30+01:00",
+ "generatedAt": "2026-12-10T06:30+01:00",
  "planningUntil": "2027-01-01",
  "semester": "Semestre d'Hiver 2026–2027",
  "days": {
-  "2026-12-02": {
-   "me": {
-    "am": [
-     "Gestes (C)",
-     "TDM Ollier 4 (SAU)"
-    ],
-    "pm": [
-     "Gestes (C)",
-     "TDM Ollier 4 (SAU)"
-    ]
-   },
-   "garde": {
-    "senior": "Russomando, Haffiane",
-    "seniorIsMe": false,
-    "nature": "Jour semaine",
-    "interne": "Ismaël"
-   },
-   "holiday": "",
-   "events": [],
-   "internes": {
-    "am": [
-     {
-      "poste": "IRM 3T",
-      "interne": "Gabriel"
-     },
-     {
-      "poste": "IRM 1,5T",
-      "interne": "Noé"
-     },
-     {
-      "poste": "ECHO",
-      "interne": "Marwane"
-     },
-     {
-      "poste": "1/2 journée libre",
-      "interne": "Milan"
-     },
-     {
-      "poste": "TDM OLLIER DIAG",
-      "interne": "Nathanaël"
-     },
-     {
-      "poste": "TDM SAU",
-      "interne": "Oussama"
-     }
-    ],
-    "pm": [
-     {
-      "poste": "1/2 journée libre",
-      "interne": "Gabriel"
-     },
-     {
-      "poste": "SCAN ACHARD",
-      "interne": "Noé"
-     },
-     {
-      "poste": "TDM SAU",
-      "interne": "Marwane"
-     },
-     {
-      "poste": "ECHO",
-      "interne": "Milan"
-     },
-     {
-      "poste": "GESTES (C)",
-      "interne": "Nathanaël"
-     },
-     {
-      "poste": "IRM",
-      "interne": "Oussama"
-     }
-    ]
-   }
-  },
   "2026-12-03": {
    "me": {
     "am": [
@@ -4750,6 +4676,83 @@
      },
      {
       "poste": "IRM",
+      "interne": "Oussama"
+     }
+    ]
+   }
+  },
+  "2027-02-23": {
+   "me": {
+    "am": [],
+    "pm": []
+   },
+   "garde": {
+    "senior": "Barat",
+    "seniorIsMe": false,
+    "nature": "Jour semaine",
+    "interne": "Dina"
+   },
+   "holiday": "",
+   "events": [
+    {
+     "kind": "cas_mardi",
+     "text": "Cas du mardi — Oussama"
+    },
+    {
+     "kind": "cours_internes",
+     "text": "Cours des internes — Dr Amandine LAPORTE : Don't touch lesion"
+    }
+   ],
+   "internes": {
+    "am": [
+     {
+      "poste": "1/2 journée libre",
+      "interne": "Gabriel"
+     },
+     {
+      "poste": "TDM SAU",
+      "interne": "Noé"
+     },
+     {
+      "poste": "RG",
+      "interne": "Marwane"
+     },
+     {
+      "poste": "IRM 1,5T",
+      "interne": "Milan"
+     },
+     {
+      "poste": "GESTES (C)",
+      "interne": "Nathanaël"
+     },
+     {
+      "poste": "IRM 3T",
+      "interne": "Oussama"
+     }
+    ],
+    "pm": [
+     {
+      "poste": "GESTES (C)",
+      "interne": "Gabriel"
+     },
+     {
+      "poste": "SCAN ACHARD",
+      "interne": "Noé"
+     },
+     {
+      "poste": "RG",
+      "interne": "Marwane"
+     },
+     {
+      "poste": "LECTURE",
+      "interne": "Milan"
+     },
+     {
+      "poste": "ECHO",
+      "interne": "Nathanaël"
+     },
+     {
+      "poste": "TDM SAU",
       "interne": "Oussama"
      }
     ]
