@@ -1,27 +1,9 @@
 {
  "version": 1,
- "generatedAt": "2026-12-12T18:30+01:00",
+ "generatedAt": "2026-12-13T06:30+01:00",
  "planningUntil": "2027-01-01",
  "semester": "Semestre d'Hiver 2026–2027",
  "days": {
-  "2026-12-05": {
-   "me": {
-    "am": [],
-    "pm": []
-   },
-   "garde": {
-    "senior": "parat, Monnier",
-    "seniorIsMe": false,
-    "nature": "Samedi garde",
-    "interne": "Eden"
-   },
-   "holiday": "",
-   "events": [],
-   "internes": {
-    "am": [],
-    "pm": []
-   }
-  },
   "2026-12-06": {
    "me": {
     "am": [],
@@ -4732,6 +4714,79 @@
      },
      {
       "poste": "1/2 journée libre",
+      "interne": "Oussama"
+     }
+    ]
+   }
+  },
+  "2027-02-26": {
+   "me": {
+    "am": [],
+    "pm": []
+   },
+   "garde": {
+    "senior": "parat",
+    "seniorIsMe": false,
+    "nature": "Jour semaine",
+    "interne": "Eden"
+   },
+   "holiday": "",
+   "events": [
+    {
+     "kind": "biblio_vendredi",
+     "text": "Biblio du vendredi — Noé"
+    }
+   ],
+   "internes": {
+    "am": [
+     {
+      "poste": "GESTES (C)",
+      "interne": "Gabriel"
+     },
+     {
+      "poste": "IRM 1,5T",
+      "interne": "Noé"
+     },
+     {
+      "poste": "RG",
+      "interne": "Marwane"
+     },
+     {
+      "poste": "ECHO",
+      "interne": "Milan"
+     },
+     {
+      "poste": "TDM SAU",
+      "interne": "Nathanaël"
+     },
+     {
+      "poste": "IRM 3T",
+      "interne": "Oussama"
+     }
+    ],
+    "pm": [
+     {
+      "poste": "TDM SAU",
+      "interne": "Gabriel"
+     },
+     {
+      "poste": "LECTURE",
+      "interne": "Noé"
+     },
+     {
+      "poste": "RG",
+      "interne": "Marwane"
+     },
+     {
+      "poste": "GESTES (C)",
+      "interne": "Milan"
+     },
+     {
+      "poste": "SCAN ACHARD",
+      "interne": "Nathanaël"
+     },
+     {
+      "poste": "CONSULTATION",
       "interne": "Oussama"
      }
     ]
