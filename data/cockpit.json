@@ -1,88 +1,9 @@
 {
  "version": 1,
- "generatedAt": "2026-12-14T18:30+01:00",
+ "generatedAt": "2026-12-15T06:30+01:00",
  "planningUntil": "2027-01-01",
  "semester": "Semestre d'Hiver 2026–2027",
  "days": {
-  "2026-12-07": {
-   "me": {
-    "am": [
-     "Consultation",
-     "UCSA",
-     "Staff RCP Méta OS"
-    ],
-    "pm": [
-     "TDM Ollier 4 (SAU)",
-     "TDM Ollier 3"
-    ]
-   },
-   "garde": {
-    "senior": "Monnier",
-    "seniorIsMe": false,
-    "nature": "Jour semaine",
-    "interne": "Nathanaël SEBBAN"
-   },
-   "holiday": "",
-   "events": [],
-   "internes": {
-    "am": [
-     {
-      "poste": "ECHO",
-      "interne": "Gabriel"
-     },
-     {
-      "poste": "1/2 journée libre",
-      "interne": "Noé"
-     },
-     {
-      "poste": "GESTES (C)",
-      "interne": "Marwane"
-     },
-     {
-      "poste": "RG",
-      "interne": "Milan"
-     },
-     {
-      "poste": "TDM SAU",
-      "interne": "Nathanaël"
-     },
-     {
-      "poste": "1/2 journée libre",
-      "interne": "Oussama"
-     }
-    ],
-    "pm": [
-     {
-      "poste": "1/2 journée libre",
-      "interne": "Gabriel"
-     },
-     {
-      "poste": "IRM",
-      "interne": "Noé"
-     },
-     {
-      "poste": "1/2 journée libre",
-      "interne": "Marwane"
-     },
-     {
-      "poste": "RG",
-      "interne": "Milan"
-     },
-     {
-      "poste": "TDM OLLIER DIAG",
-      "interne": "Nathanaël"
-     },
-     {
-      "poste": "TDM SAU",
-      "interne": "Oussama"
-     },
-     {
-      "poste": "GESTES (C)",
-      "interne": "FERMÉ"
-     }
-    ]
-   }
-  },
   "2026-12-08": {
    "me": {
     "am": [
@@ -4784,6 +4705,24 @@
     "seniorIsMe": false,
     "nature": "Samedi garde",
     "interne": "Gabriel COTTIN"
+   },
+   "holiday": "",
+   "events": [],
+   "internes": {
+    "am": [],
+    "pm": []
+   }
+  },
+  "2027-02-28": {
+   "me": {
+    "am": [],
+    "pm": []
+   },
+   "garde": {
+    "senior": "parat",
+    "seniorIsMe": false,
+    "nature": "Dimanche / Férié",
+    "interne": "Ismaël"
    },
    "holiday": "",
    "events": [],
