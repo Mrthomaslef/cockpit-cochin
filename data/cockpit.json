@@ -1,83 +1,9 @@
 {
  "version": 1,
- "generatedAt": "2026-12-16T18:30+01:00",
+ "generatedAt": "2026-12-17T06:30+01:00",
  "planningUntil": "2027-01-01",
  "semester": "Semestre d'Hiver 2026–2027",
  "days": {
-  "2026-12-09": {
-   "me": {
-    "am": [
-     "Gestes (C)",
-     "TDM Ollier 4 (SAU)"
-    ],
-    "pm": [
-     "Consultation",
-     "UCSA"
-    ]
-   },
-   "garde": {
-    "senior": "Lusi",
-    "seniorIsMe": false,
-    "nature": "Jour semaine",
-    "interne": "Jérémic"
-   },
-   "holiday": "",
-   "events": [],
-   "internes": {
-    "am": [
-     {
-      "poste": "IRM 1,5T",
-      "interne": "Gabriel"
-     },
-     {
-      "poste": "TDM OLLIER DIAG",
-      "interne": "Noé"
-     },
-     {
-      "poste": "TDM SAU",
-      "interne": "Marwane"
-     },
-     {
-      "poste": "IRM 3T",
-      "interne": "Milan"
-     },
-     {
-      "poste": "GESTES (C)",
-      "interne": "Nathanaël"
-     },
-     {
-      "poste": "ECHO",
-      "interne": "Oussama"
-     }
-    ],
-    "pm": [
-     {
-      "poste": "TDM SAU",
-      "interne": "Gabriel"
-     },
-     {
-      "poste": "GESTES (C)",
-      "interne": "Noé"
-     },
-     {
-      "poste": "ECHO",
-      "interne": "Marwane"
-     },
-     {
-      "poste": "1/2 journée libre",
-      "interne": "Milan"
-     },
-     {
-      "poste": "IRM",
-      "interne": "Nathanaël"
-     },
-     {
-      "poste": "SCAN ACHARD",
-      "interne": "Oussama"
-     }
-    ]
-   }
-  },
   "2026-12-10": {
    "me": {
     "am": [
@@ -4709,6 +4635,83 @@
      },
      {
       "poste": "TDM SAU",
+      "interne": "Oussama"
+     }
+    ]
+   }
+  },
+  "2027-03-02": {
+   "me": {
+    "am": [],
+    "pm": []
+   },
+   "garde": {
+    "senior": "Barat",
+    "seniorIsMe": false,
+    "nature": "Jour semaine",
+    "interne": "Milan KORSEC"
+   },
+   "holiday": "",
+   "events": [
+    {
+     "kind": "cas_mardi",
+     "text": "Cas du mardi — Marwane"
+    },
+    {
+     "kind": "cours_internes",
+     "text": "Cours des internes — Dr Wassef KHALED : MODIC ou SPD"
+    }
+   ],
+   "internes": {
+    "am": [
+     {
+      "poste": "RG",
+      "interne": "Gabriel"
+     },
+     {
+      "poste": "TDM SAU",
+      "interne": "Noé"
+     },
+     {
+      "poste": "IRM 1,5T",
+      "interne": "Marwane"
+     },
+     {
+      "poste": "GESTES (C)",
+      "interne": "Milan"
+     },
+     {
+      "poste": "IRM 3T",
+      "interne": "Nathanaël"
+     },
+     {
+      "poste": "SCAN ACHARD",
+      "interne": "Oussama"
+     }
+    ],
+    "pm": [
+     {
+      "poste": "RG",
+      "interne": "Gabriel"
+     },
+     {
+      "poste": "SCAN ACHARD",
+      "interne": "Noé"
+     },
+     {
+      "poste": "GESTES (C)",
+      "interne": "Marwane"
+     },
+     {
+      "poste": "TDM SAU",
+      "interne": "Milan"
+     },
+     {
+      "poste": "CONSULTATION",
+      "interne": "Nathanaël"
+     },
+     {
+      "poste": "LECTURE",
       "interne": "Oussama"
      }
     ]
