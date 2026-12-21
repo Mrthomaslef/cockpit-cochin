@@ -1,27 +1,9 @@
 {
  "version": 1,
- "generatedAt": "2026-12-20T18:30+01:00",
+ "generatedAt": "2026-12-21T06:30+01:00",
  "planningUntil": "2027-01-01",
  "semester": "Semestre d'Hiver 2026–2027",
  "days": {
-  "2026-12-13": {
-   "me": {
-    "am": [],
-    "pm": []
-   },
-   "garde": {
-    "senior": "lo tito",
-    "seniorIsMe": false,
-    "nature": "Dimanche / Férié",
-    "interne": "Marwane HAMMAMI"
-   },
-   "holiday": "",
-   "events": [],
-   "internes": {
-    "am": [],
-    "pm": []
-   }
-  },
   "2026-12-14": {
    "me": {
     "am": [
@@ -4759,6 +4741,24 @@
       "interne": "FERMÉ"
      }
     ]
+   }
+  },
+  "2027-03-06": {
+   "me": {
+    "am": [],
+    "pm": []
+   },
+   "garde": {
+    "senior": "parat",
+    "seniorIsMe": false,
+    "nature": "Samedi garde",
+    "interne": "Thomas"
+   },
+   "holiday": "",
+   "events": [],
+   "internes": {
+    "am": [],
+    "pm": []
    }
   }
  }
