@@ -1,7 +1,7 @@
 {
  "version": 1,
- "generatedAt": "2026-12-21T06:30+01:00",
- "planningUntil": "2027-01-01",
+ "generatedAt": "2026-12-21T18:30+01:00",
+ "planningUntil": "2027-01-29",
  "semester": "Semestre d'Hiver 2026–2027",
  "days": {
   "2026-12-14": {
@@ -1238,8 +1238,15 @@
   },
   "2027-01-04": {
    "me": {
-    "am": [],
-    "pm": []
+    "am": [
+     "Consultation",
+     "UCSA",
+     "Staff RCP Méta OS"
+    ],
+    "pm": [
+     "Gestes (C)",
+     "TDM Ollier 4 (SAU)"
+    ]
    },
    "garde": {
     "senior": "Monnier",
@@ -1306,8 +1313,12 @@
   },
   "2027-01-05": {
    "me": {
-    "am": [],
-    "pm": []
+    "am": [
+     "TDM Achard 1"
+    ],
+    "pm": [
+     "TDM Achard 1"
+    ]
    },
    "garde": {
     "senior": "Dohan",
@@ -1383,8 +1394,13 @@
   },
   "2027-01-06": {
    "me": {
-    "am": [],
-    "pm": []
+    "am": [
+     "Gestes (C)",
+     "TDM Ollier 4 (SAU)"
+    ],
+    "pm": [
+     "Gestes (C)"
+    ]
    },
    "garde": {
     "senior": "Lemouchi",
@@ -1451,8 +1467,12 @@
   },
   "2027-01-07": {
    "me": {
-    "am": [],
-    "pm": []
+    "am": [
+     "Journée libre Cochin"
+    ],
+    "pm": [
+     "Journée libre Cochin"
+    ]
    },
    "garde": {
     "senior": "Russomando",
@@ -1519,8 +1539,12 @@
   },
   "2027-01-08": {
    "me": {
-    "am": [],
-    "pm": []
+    "am": [
+     "Écho (9h-12h)"
+    ],
+    "pm": [
+     "IRM"
+    ]
    },
    "garde": {
     "senior": "Pesce",
@@ -1632,8 +1656,15 @@
   },
   "2027-01-11": {
    "me": {
-    "am": [],
-    "pm": []
+    "am": [
+     "Consultation",
+     "UCSA",
+     "Staff RCP Méta OS"
+    ],
+    "pm": [
+     "TDM Ollier 4 (SAU)",
+     "TDM Ollier 3"
+    ]
    },
    "garde": {
     "senior": "Allel",
@@ -1700,8 +1731,12 @@
   },
   "2027-01-12": {
    "me": {
-    "am": [],
-    "pm": []
+    "am": [
+     "TDM Achard 1"
+    ],
+    "pm": [
+     "TDM Achard 1"
+    ]
    },
    "garde": {
     "senior": "Barat",
@@ -1777,8 +1812,13 @@
   },
   "2027-01-13": {
    "me": {
-    "am": [],
-    "pm": []
+    "am": [
+     "Gestes (C)",
+     "TDM Ollier 4 (SAU)"
+    ],
+    "pm": [
+     "Consultation"
+    ]
    },
    "garde": {
     "senior": "Chassagnon",
@@ -1845,8 +1885,12 @@
   },
   "2027-01-14": {
    "me": {
-    "am": [],
-    "pm": []
+    "am": [
+     "Journée libre Cochin"
+    ],
+    "pm": [
+     "Journée libre Cochin"
+    ]
    },
    "garde": {
     "senior": "Pradier",
@@ -1913,7 +1957,9 @@
   },
   "2027-01-15": {
    "me": {
-    "am": [],
+    "am": [
+     "Écho (9h-12h)"
+    ],
     "pm": []
    },
    "garde": {
@@ -2173,8 +2219,13 @@
   },
   "2027-01-20": {
    "me": {
-    "am": [],
-    "pm": []
+    "am": [
+     "Gestes (C)",
+     "TDM Ollier 4 (SAU)"
+    ],
+    "pm": [
+     "TDM Achard 1"
+    ]
    },
    "garde": {
     "senior": "Russomando, Haffiane",
@@ -2248,8 +2299,12 @@
   },
   "2027-01-21": {
    "me": {
-    "am": [],
-    "pm": []
+    "am": [
+     "Journée libre Cochin"
+    ],
+    "pm": [
+     "Journée libre Cochin"
+    ]
    },
    "garde": {
     "senior": "Lecomte",
@@ -2316,8 +2371,12 @@
   },
   "2027-01-22": {
    "me": {
-    "am": [],
-    "pm": []
+    "am": [
+     "Écho (9h-12h)"
+    ],
+    "pm": [
+     "IRM"
+    ]
    },
    "garde": {
     "senior": "Talabard",
@@ -2429,8 +2488,14 @@
   },
   "2027-01-25": {
    "me": {
-    "am": [],
-    "pm": []
+    "am": [
+     "Consultation",
+     "UCSA"
+    ],
+    "pm": [
+     "Gestes (C)",
+     "TDM Ollier 4 (SAU)"
+    ]
    },
    "garde": {
     "senior": "Pesce",
@@ -2497,8 +2562,12 @@
   },
   "2027-01-26": {
    "me": {
-    "am": [],
-    "pm": []
+    "am": [
+     "TDM Achard 1"
+    ],
+    "pm": [
+     "TDM Achard 1"
+    ]
    },
    "garde": {
     "senior": "Dohan",
@@ -2574,8 +2643,12 @@
   },
   "2027-01-27": {
    "me": {
-    "am": [],
-    "pm": []
+    "am": [
+     "Gestes (C)"
+    ],
+    "pm": [
+     "Consultation"
+    ]
    },
    "garde": {
     "senior": "Pradier",
@@ -2642,8 +2715,12 @@
   },
   "2027-01-28": {
    "me": {
-    "am": [],
-    "pm": []
+    "am": [
+     "Journée libre Cochin"
+    ],
+    "pm": [
+     "Journée libre Cochin"
+    ]
    },
    "garde": {
     "senior": "Lusi",
@@ -2710,7 +2787,9 @@
   },
   "2027-01-29": {
    "me": {
-    "am": [],
+    "am": [
+     "Écho (9h-12h)"
+    ],
     "pm": []
    },
    "garde": {
