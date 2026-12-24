@@ -1,82 +1,9 @@
 {
  "version": 1,
- "generatedAt": "2026-12-23T18:30+01:00",
+ "generatedAt": "2026-12-24T18:30+01:00",
  "planningUntil": "2027-01-29",
  "semester": "Semestre d'Hiver 2026–2027",
  "days": {
-  "2026-12-16": {
-   "me": {
-    "am": [
-     "Gestes (C)"
-    ],
-    "pm": [
-     "Consultation",
-     "UCSA"
-    ]
-   },
-   "garde": {
-    "senior": "parat",
-    "seniorIsMe": false,
-    "nature": "Jour semaine",
-    "interne": "Eden"
-   },
-   "holiday": "",
-   "events": [],
-   "internes": {
-    "am": [
-     {
-      "poste": "IRM 3T",
-      "interne": "Gabriel"
-     },
-     {
-      "poste": "ECHO",
-      "interne": "Noé"
-     },
-     {
-      "poste": "IRM 1,5T",
-      "interne": "Marwane"
-     },
-     {
-      "poste": "GESTES (C)",
-      "interne": "Milan"
-     },
-     {
-      "poste": "TDM SAU",
-      "interne": "Nathanaël"
-     },
-     {
-      "poste": "TDM OLLIER DIAG",
-      "interne": "Oussama"
-     }
-    ],
-    "pm": [
-     {
-      "poste": "SCAN ACHARD",
-      "interne": "Gabriel"
-     },
-     {
-      "poste": "IRM",
-      "interne": "Noé"
-     },
-     {
-      "poste": "1/2 journée libre",
-      "interne": "Marwane"
-     },
-     {
-      "poste": "TDM SAU",
-      "interne": "Milan"
-     },
-     {
-      "poste": "ECHO",
-      "interne": "Nathanaël"
-     },
-     {
-      "poste": "GESTES (C)",
-      "interne": "Oussama"
-     }
-    ]
-   }
-  },
   "2026-12-17": {
    "me": {
     "am": [
@@ -4781,6 +4708,83 @@
      },
      {
       "poste": "TDM SAU",
+      "interne": "Oussama"
+     }
+    ]
+   }
+  },
+  "2027-03-09": {
+   "me": {
+    "am": [],
+    "pm": []
+   },
+   "garde": {
+    "senior": "Dohan",
+    "seniorIsMe": false,
+    "nature": "Jour semaine",
+    "interne": "Laila"
+   },
+   "holiday": "",
+   "events": [
+    {
+     "kind": "cas_mardi",
+     "text": "Cas du mardi — Milan"
+    },
+    {
+     "kind": "cours_internes",
+     "text": "Cours des internes — Dr Éric PESSIS : Artéfacts et prothèses"
+    }
+   ],
+   "internes": {
+    "am": [
+     {
+      "poste": "1/2 journée libre",
+      "interne": "Gabriel"
+     },
+     {
+      "poste": "TDM SAU",
+      "interne": "Noé"
+     },
+     {
+      "poste": "IRM 3T",
+      "interne": "Marwane"
+     },
+     {
+      "poste": "GESTES (C)",
+      "interne": "Milan"
+     },
+     {
+      "poste": "IRM 1,5T",
+      "interne": "Nathanaël"
+     },
+     {
+      "poste": "ECHO",
+      "interne": "Oussama"
+     }
+    ],
+    "pm": [
+     {
+      "poste": "ECHO",
+      "interne": "Gabriel"
+     },
+     {
+      "poste": "LECTURE",
+      "interne": "Noé"
+     },
+     {
+      "poste": "TDM SAU",
+      "interne": "Marwane"
+     },
+     {
+      "poste": "CONSULTATION",
+      "interne": "Milan"
+     },
+     {
+      "poste": "SCAN ACHARD",
+      "interne": "Nathanaël"
+     },
+     {
+      "poste": "GESTES (C)",
       "interne": "Oussama"
      }
     ]
