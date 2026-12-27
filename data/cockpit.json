@@ -1,27 +1,9 @@
 {
  "version": 1,
- "generatedAt": "2026-12-26T18:30+01:00",
+ "generatedAt": "2026-12-27T18:30+01:00",
  "planningUntil": "2027-01-29",
  "semester": "Semestre d'Hiver 2026–2027",
  "days": {
-  "2026-12-19": {
-   "me": {
-    "am": [],
-    "pm": []
-   },
-   "garde": {
-    "senior": "Hamadouche",
-    "seniorIsMe": false,
-    "nature": "Samedi garde",
-    "interne": "Gabriel COTTIN"
-   },
-   "holiday": "",
-   "events": [],
-   "internes": {
-    "am": [],
-    "pm": []
-   }
-  },
   "2026-12-20": {
    "me": {
     "am": [],
@@ -4768,6 +4750,79 @@
      },
      {
       "poste": "1/2 journée libre",
+      "interne": "Oussama"
+     }
+    ]
+   }
+  },
+  "2027-03-12": {
+   "me": {
+    "am": [],
+    "pm": []
+   },
+   "garde": {
+    "senior": "Talabard",
+    "seniorIsMe": false,
+    "nature": "Jour semaine",
+    "interne": "Marwane HAMMAMI"
+   },
+   "holiday": "",
+   "events": [
+    {
+     "kind": "biblio_vendredi",
+     "text": "Biblio du vendredi — Nathanaël"
+    }
+   ],
+   "internes": {
+    "am": [
+     {
+      "poste": "IRM 3T",
+      "interne": "Gabriel"
+     },
+     {
+      "poste": "1/2 journée libre",
+      "interne": "Noé"
+     },
+     {
+      "poste": "ECHO",
+      "interne": "Marwane"
+     },
+     {
+      "poste": "1/2 journée libre",
+      "interne": "Milan"
+     },
+     {
+      "poste": "TDM SAU",
+      "interne": "Nathanaël"
+     },
+     {
+      "poste": "GESTES (C)",
+      "interne": "Oussama"
+     }
+    ],
+    "pm": [
+     {
+      "poste": "SCAN ACHARD",
+      "interne": "Gabriel"
+     },
+     {
+      "poste": "TDM SAU",
+      "interne": "Noé"
+     },
+     {
+      "poste": "CONSULTATION",
+      "interne": "Marwane"
+     },
+     {
+      "poste": "TDM SAU",
+      "interne": "Milan"
+     },
+     {
+      "poste": "GESTES (C)",
+      "interne": "Nathanaël"
+     },
+     {
+      "poste": "IRM",
       "interne": "Oussama"
      }
     ]
