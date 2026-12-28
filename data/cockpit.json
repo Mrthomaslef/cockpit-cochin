@@ -1,27 +1,9 @@
 {
  "version": 1,
- "generatedAt": "2026-12-27T18:30+01:00",
+ "generatedAt": "2026-12-28T06:30+01:00",
  "planningUntil": "2027-01-29",
  "semester": "Semestre d'Hiver 2026–2027",
  "days": {
-  "2026-12-20": {
-   "me": {
-    "am": [],
-    "pm": []
-   },
-   "garde": {
-    "senior": "Russomando, Pesce",
-    "seniorIsMe": false,
-    "nature": "Dimanche / Férié",
-    "interne": "Oussama TALIB"
-   },
-   "holiday": "",
-   "events": [],
-   "internes": {
-    "am": [],
-    "pm": []
-   }
-  },
   "2026-12-21": {
    "me": {
     "am": [
@@ -4826,6 +4808,24 @@
       "interne": "Oussama"
      }
     ]
+   }
+  },
+  "2027-03-13": {
+   "me": {
+    "am": [],
+    "pm": []
+   },
+   "garde": {
+    "senior": "Lemouchi",
+    "seniorIsMe": false,
+    "nature": "Samedi garde",
+    "interne": "Oussama TALIB"
+   },
+   "holiday": "",
+   "events": [],
+   "internes": {
+    "am": [],
+    "pm": []
    }
   }
  }
