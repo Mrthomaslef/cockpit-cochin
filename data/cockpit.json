@@ -1,92 +1,9 @@
 {
  "version": 1,
- "generatedAt": "2026-12-28T18:30+01:00",
+ "generatedAt": "2026-12-29T06:30+01:00",
  "planningUntil": "2027-01-29",
  "semester": "Semestre d'Hiver 2026–2027",
  "days": {
-  "2026-12-21": {
-   "me": {
-    "am": [
-     "Consultation",
-     "UCSA",
-     "Staff RCP Méta OS"
-    ],
-    "pm": [
-     "Gestes (C)",
-     "TDM Ollier 4 (SAU)"
-    ]
-   },
-   "garde": {
-    "senior": "Lefevre",
-    "seniorIsMe": true,
-    "nature": "Jour semaine",
-    "interne": "Ismaël"
-   },
-   "holiday": "",
-   "events": [],
-   "internes": {
-    "am": [
-     {
-      "poste": "TDM SAU",
-      "interne": "Gabriel"
-     },
-     {
-      "poste": "TDM SAU",
-      "interne": "Noé"
-     },
-     {
-      "poste": "1/2 journée libre",
-      "interne": "Marwane"
-     },
-     {
-      "poste": "1/2 journée libre",
-      "interne": "Milan"
-     },
-     {
-      "poste": "1/2 journée libre",
-      "interne": "Nathanaël"
-     },
-     {
-      "poste": "RG",
-      "interne": "Oussama"
-     },
-     {
-      "poste": "ECHO",
-      "interne": "FERMÉ"
-     },
-     {
-      "poste": "GESTES (C)",
-      "interne": "FERMÉ"
-     }
-    ],
-    "pm": [
-     {
-      "poste": "1/2 journée libre",
-      "interne": "Gabriel"
-     },
-     {
-      "poste": "1/2 journée libre",
-      "interne": "Noé"
-     },
-     {
-      "poste": "TDM OLLIER DIAG",
-      "interne": "Marwane"
-     },
-     {
-      "poste": "IRM",
-      "interne": "Milan"
-     },
-     {
-      "poste": "TDM SAU",
-      "interne": "Nathanaël"
-     },
-     {
-      "poste": "RG",
-      "interne": "Oussama"
-     }
-    ]
-   }
-  },
   "2026-12-22": {
    "me": {
     "am": [
@@ -4820,6 +4737,24 @@
     "seniorIsMe": false,
     "nature": "Samedi garde",
     "interne": "Oussama TALIB"
+   },
+   "holiday": "",
+   "events": [],
+   "internes": {
+    "am": [],
+    "pm": []
+   }
+  },
+  "2027-03-14": {
+   "me": {
+    "am": [],
+    "pm": []
+   },
+   "garde": {
+    "senior": "Talabard",
+    "seniorIsMe": false,
+    "nature": "Dimanche / Férié",
+    "interne": "Laila"
    },
    "holiday": "",
    "events": [],
