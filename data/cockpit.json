@@ -1,93 +1,9 @@
 {
  "version": 1,
- "generatedAt": "2026-12-29T18:30+01:00",
+ "generatedAt": "2026-12-30T06:30+01:00",
  "planningUntil": "2027-01-29",
  "semester": "Semestre d'Hiver 2026–2027",
  "days": {
-  "2026-12-22": {
-   "me": {
-    "am": [
-     "TDM Achard 1"
-    ],
-    "pm": [
-     "TDM Achard 1"
-    ]
-   },
-   "garde": {
-    "senior": "Dohan",
-    "seniorIsMe": false,
-    "nature": "Jour semaine",
-    "interne": "Anna"
-   },
-   "holiday": "",
-   "events": [],
-   "internes": {
-    "am": [
-     {
-      "poste": "IRM 3T",
-      "interne": "Gabriel"
-     },
-     {
-      "poste": "TDM SAU",
-      "interne": "Noé"
-     },
-     {
-      "poste": "IRM 1,5T",
-      "interne": "Marwane"
-     },
-     {
-      "poste": "SCAN ACHARD",
-      "interne": "Milan"
-     },
-     {
-      "poste": "1/2 journée libre",
-      "interne": "Nathanaël"
-     },
-     {
-      "poste": "1/2 journée libre",
-      "interne": "Oussama"
-     },
-     {
-      "poste": "ECHO",
-      "interne": "FERMÉ"
-     },
-     {
-      "poste": "GESTES (C)",
-      "interne": "FERMÉ"
-     }
-    ],
-    "pm": [
-     {
-      "poste": "SCAN ACHARD",
-      "interne": "Gabriel"
-     },
-     {
-      "poste": "SCAN ACHARD",
-      "interne": "Noé"
-     },
-     {
-      "poste": "SCAN ACHARD",
-      "interne": "Marwane"
-     },
-     {
-      "poste": "TDM SAU",
-      "interne": "Milan"
-     },
-     {
-      "poste": "CONSULTATION",
-      "interne": "Nathanaël"
-     },
-     {
-      "poste": "ECHO",
-      "interne": "Oussama"
-     },
-     {
-      "poste": "GESTES (C)",
-      "interne": "FERMÉ"
-     }
-    ]
-   }
-  },
   "2026-12-23": {
    "me": {
     "am": [],
@@ -4761,6 +4677,74 @@
    "internes": {
     "am": [],
     "pm": []
+   }
+  },
+  "2027-03-15": {
+   "me": {
+    "am": [],
+    "pm": []
+   },
+   "garde": {
+    "senior": "Gracia",
+    "seniorIsMe": false,
+    "nature": "Jour semaine",
+    "interne": "Thomas"
+   },
+   "holiday": "",
+   "events": [],
+   "internes": {
+    "am": [
+     {
+      "poste": "TDM SAU",
+      "interne": "Gabriel"
+     },
+     {
+      "poste": "ECHO",
+      "interne": "Noé"
+     },
+     {
+      "poste": "GESTES (C)",
+      "interne": "Marwane"
+     },
+     {
+      "poste": "1/2 journée libre",
+      "interne": "Milan"
+     },
+     {
+      "poste": "ECHO",
+      "interne": "Nathanaël"
+     },
+     {
+      "poste": "1/2 journée libre",
+      "interne": "Oussama"
+     }
+    ],
+    "pm": [
+     {
+      "poste": "1/2 journée libre",
+      "interne": "Gabriel"
+     },
+     {
+      "poste": "TDM SAU",
+      "interne": "Noé"
+     },
+     {
+      "poste": "TDM OLLIER DIAG",
+      "interne": "Marwane"
+     },
+     {
+      "poste": "TDM SAU",
+      "interne": "Milan"
+     },
+     {
+      "poste": "1/2 journée libre",
+      "interne": "Nathanaël"
+     },
+     {
+      "poste": "IRM",
+      "interne": "Oussama"
+     }
+    ]
    }
   }
  }
