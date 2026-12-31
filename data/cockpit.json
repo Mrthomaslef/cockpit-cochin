@@ -1,96 +1,9 @@
 {
  "version": 1,
- "generatedAt": "2026-12-30T18:30+01:00",
+ "generatedAt": "2026-12-31T06:30+01:00",
  "planningUntil": "2027-01-29",
  "semester": "Semestre d'Hiver 2026–2027",
  "days": {
-  "2026-12-23": {
-   "me": {
-    "am": [],
-    "pm": [
-     "TDM Achard 1",
-     "UCSA"
-    ]
-   },
-   "garde": {
-    "senior": "Chassagnon",
-    "seniorIsMe": false,
-    "nature": "Jour semaine",
-    "interne": "Nathanaël SEBBAN"
-   },
-   "holiday": "",
-   "events": [],
-   "internes": {
-    "am": [
-     {
-      "poste": "1/2 journée libre",
-      "interne": "Gabriel"
-     },
-     {
-      "poste": "1/2 journée libre",
-      "interne": "Noé"
-     },
-     {
-      "poste": "TDM SAU",
-      "interne": "Marwane"
-     },
-     {
-      "poste": "IRM 3T",
-      "interne": "Milan"
-     },
-     {
-      "poste": "IRM 1,5T",
-      "interne": "Nathanaël"
-     },
-     {
-      "poste": "TDM OLLIER DIAG",
-      "interne": "Oussama"
-     },
-     {
-      "poste": "ECHO",
-      "interne": "FERMÉ"
-     },
-     {
-      "poste": "GESTES (C)",
-      "interne": "FERMÉ"
-     }
-    ],
-    "pm": [
-     {
-      "poste": "IRM",
-      "interne": "Gabriel"
-     },
-     {
-      "poste": "SCAN ACHARD",
-      "interne": "Noé"
-     },
-     {
-      "poste": "1/2 journée libre",
-      "interne": "Marwane"
-     },
-     {
-      "poste": "TDM SAU",
-      "interne": "Milan"
-     },
-     {
-      "poste": "1/2 journée libre",
-      "interne": "Nathanaël"
-     },
-     {
-      "poste": "SCAN ACHARD",
-      "interne": "Oussama"
-     },
-     {
-      "poste": "GESTES (C)",
-      "interne": "FERMÉ"
-     },
-     {
-      "poste": "ECHO",
-      "interne": "FERMÉ"
-     }
-    ]
-   }
-  },
   "2026-12-24": {
    "me": {
     "am": [
@@ -4742,6 +4655,83 @@
      },
      {
       "poste": "IRM",
+      "interne": "Oussama"
+     }
+    ]
+   }
+  },
+  "2027-03-16": {
+   "me": {
+    "am": [],
+    "pm": []
+   },
+   "garde": {
+    "senior": "Barat",
+    "seniorIsMe": false,
+    "nature": "Jour semaine",
+    "interne": "Loïc"
+   },
+   "holiday": "",
+   "events": [
+    {
+     "kind": "cas_mardi",
+     "text": "Cas du mardi — Noé"
+    },
+    {
+     "kind": "cours_internes",
+     "text": "Cours des internes — Dr Marie-Pauline TALABARD : Ablation percutanée OS"
+    }
+   ],
+   "internes": {
+    "am": [
+     {
+      "poste": "1/2 journée libre",
+      "interne": "Gabriel"
+     },
+     {
+      "poste": "TDM SAU",
+      "interne": "Noé"
+     },
+     {
+      "poste": "IRM 3T",
+      "interne": "Marwane"
+     },
+     {
+      "poste": "GESTES (C)",
+      "interne": "Milan"
+     },
+     {
+      "poste": "IRM 1,5T",
+      "interne": "Nathanaël"
+     },
+     {
+      "poste": "SCAN ACHARD",
+      "interne": "Oussama"
+     }
+    ],
+    "pm": [
+     {
+      "poste": "CONSULTATION",
+      "interne": "Gabriel"
+     },
+     {
+      "poste": "GESTES (C)",
+      "interne": "Noé"
+     },
+     {
+      "poste": "TDM SAU",
+      "interne": "Marwane"
+     },
+     {
+      "poste": "SCAN ACHARD",
+      "interne": "Milan"
+     },
+     {
+      "poste": "LECTURE",
+      "interne": "Nathanaël"
+     },
+     {
+      "poste": "ECHO",
       "interne": "Oussama"
      }
     ]
