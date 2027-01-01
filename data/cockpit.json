@@ -1,105 +1,9 @@
 {
  "version": 1,
- "generatedAt": "2026-12-31T18:30+01:00",
+ "generatedAt": "2027-01-01T06:30+01:00",
  "planningUntil": "2027-01-29",
  "semester": "Semestre d'Hiver 2026–2027",
  "days": {
-  "2026-12-24": {
-   "me": {
-    "am": [
-     "Journée libre Cochin"
-    ],
-    "pm": [
-     "Journée libre Cochin"
-    ]
-   },
-   "garde": {
-    "senior": "",
-    "seniorIsMe": false,
-    "nature": "Jour semaine",
-    "interne": "Gabriel COTTIN"
-   },
-   "holiday": "",
-   "events": [],
-   "internes": {
-    "am": [
-     {
-      "poste": "TDM SAU",
-      "interne": "Gabriel"
-     },
-     {
-      "poste": "TDM SAU",
-      "interne": "Noé"
-     },
-     {
-      "poste": "1/2 journée libre",
-      "interne": "Marwane"
-     },
-     {
-      "poste": "1/2 journée libre",
-      "interne": "Milan"
-     },
-     {
-      "poste": "RG",
-      "interne": "Nathanaël"
-     },
-     {
-      "poste": "SCAN ACHARD",
-      "interne": "Oussama"
-     },
-     {
-      "poste": "ECHO",
-      "interne": "FERMÉ"
-     },
-     {
-      "poste": "GESTES (C)",
-      "interne": "FERMÉ"
-     }
-    ],
-    "pm": [
-     {
-      "poste": "1/2 journée libre",
-      "interne": "Gabriel"
-     },
-     {
-      "poste": "SCAN ACHARD",
-      "interne": "Noé"
-     },
-     {
-      "poste": "TDM SAU",
-      "interne": "Marwane"
-     },
-     {
-      "poste": "1/2 journée libre",
-      "interne": "Milan"
-     },
-     {
-      "poste": "RG",
-      "interne": "Nathanaël"
-     },
-     {
-      "poste": "1/2 journée libre",
-      "interne": "Oussama"
-     },
-     {
-      "poste": "GESTES (C)",
-      "interne": "FERMÉ"
-     },
-     {
-      "poste": "IRM",
-      "interne": "FERMÉ"
-     },
-     {
-      "poste": "ECHO",
-      "interne": "FERMÉ"
-     },
-     {
-      "poste": "ALLURA",
-      "interne": "FERMÉ"
-     }
-    ]
-   }
-  },
   "2026-12-25": {
    "me": {
     "am": [],
@@ -4732,6 +4636,74 @@
      },
      {
       "poste": "ECHO",
+      "interne": "Oussama"
+     }
+    ]
+   }
+  },
+  "2027-03-17": {
+   "me": {
+    "am": [],
+    "pm": []
+   },
+   "garde": {
+    "senior": "Pesce, Haffiane",
+    "seniorIsMe": false,
+    "nature": "Jour semaine",
+    "interne": "Eden"
+   },
+   "holiday": "",
+   "events": [],
+   "internes": {
+    "am": [
+     {
+      "poste": "IRM 1,5T",
+      "interne": "Gabriel"
+     },
+     {
+      "poste": "1/2 journée libre",
+      "interne": "Noé"
+     },
+     {
+      "poste": "TDM OLLIER DIAG",
+      "interne": "Marwane"
+     },
+     {
+      "poste": "TDM SAU",
+      "interne": "Milan"
+     },
+     {
+      "poste": "ECHO",
+      "interne": "Nathanaël"
+     },
+     {
+      "poste": "IRM 3T",
+      "interne": "Oussama"
+     }
+    ],
+    "pm": [
+     {
+      "poste": "GESTES (C)",
+      "interne": "Gabriel"
+     },
+     {
+      "poste": "IRM",
+      "interne": "Noé"
+     },
+     {
+      "poste": "1/2 journée libre",
+      "interne": "Marwane"
+     },
+     {
+      "poste": "ECHO",
+      "interne": "Milan"
+     },
+     {
+      "poste": "SCAN ACHARD",
+      "interne": "Nathanaël"
+     },
+     {
+      "poste": "TDM SAU",
       "interne": "Oussama"
      }
     ]
